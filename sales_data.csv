@@ -1,0 +1,1201 @@
+order_id,order_date,product_name,category,region,city,quantity,unit_price,discount_pct,revenue,customer_id
+ORD-10822,2024-01-22,Plant Pot Ceramic,Home & Garden,South,Kochi,1,12.77,0,12.77,CUST-2975
+ORD-10209,2024-01-23,Running Shoes X7,Sports,North,Delhi,2,59.58,5,113.2,CUST-3156
+ORD-10073,2024-01-24,Face Serum Bundle,Beauty,West,Surat,2,39.24,0,78.48,CUST-2170
+ORD-11169,2024-01-26,Moisturizer SPF50,Beauty,East,Patna,1,23.57,10,21.21,CUST-1603
+ORD-10129,2024-01-27,Women's Kurti,Apparel,West,Surat,1,20.13,0,20.13,CUST-3856
+ORD-10206,2024-01-31,Cotton Bed Sheet Set,Home & Garden,North,Delhi,1,47.16,10,42.44,CUST-4330
+ORD-10408,2024-02-02,Kitchen Knife Set,Home & Garden,North,Jaipur,1,80.24,0,80.24,CUST-2505
+ORD-10946,2024-02-03,Water Bottle Insulated,Sports,North,Delhi,1,20.56,5,19.53,CUST-3607
+ORD-10457,2024-02-03,Wireless Earbuds Pro,Electronics,Central,Indore,1,82.51,0,82.51,CUST-4140
+ORD-10471,2024-02-04,Bluetooth Speaker,Electronics,North,Lucknow,1,54.14,0,54.14,CUST-3903
+ORD-10841,2024-02-06,Face Serum Bundle,Beauty,South,Chennai,2,47.56,0,95.12,CUST-3583
+ORD-10899,2024-02-06,Plant Pot Ceramic,Home & Garden,North,Lucknow,1,15.83,5,15.04,CUST-4995
+ORD-10333,2024-02-07,Smart Watch X3,Electronics,West,Surat,1,130.16,0,130.16,CUST-1618
+ORD-10564,2024-02-08,Denim Jeans,Apparel,North,Jaipur,1,43.1,0,43.1,CUST-4947
+ORD-10245,2024-02-09,Protein Powder 2kg,Sports,North,Delhi,1,40.68,0,40.68,CUST-1359
+ORD-10172,2024-02-10,USB-C Hub,Electronics,South,Hyderabad,2,33.31,0,66.62,CUST-4780
+ORD-10937,2024-02-12,Face Serum Bundle,Beauty,North,Delhi,2,46.33,5,88.03,CUST-1357
+ORD-10795,2024-02-12,Lip Gloss Set,Beauty,East,Bhubaneswar,1,16.18,0,16.18,CUST-4236
+ORD-11074,2024-02-12,Water Bottle Insulated,Sports,North,Jaipur,1,19.57,5,18.59,CUST-3920
+ORD-10372,2024-02-12,Running Shoes X7,Sports,South,Hyderabad,1,64.8,0,64.8,CUST-2950
+ORD-10883,2024-02-14,Cotton Bed Sheet Set,Home & Garden,South,Bangalore,1,59.35,0,59.35,CUST-1186
+ORD-10641,2024-02-14,Denim Jeans,Apparel,South,Hyderabad,5,41.79,0,208.95,CUST-3261
+ORD-10011,2024-02-15,Women's Kurti,Apparel,North,Lucknow,3,24.84,0,74.52,CUST-1131
+ORD-11050,2024-02-16,Denim Jeans,Apparel,Central,Nagpur,3,40.14,0,120.42,CUST-4402
+ORD-10926,2024-02-17,Yoga Mat Premium,Sports,West,Pune,1,31.98,10,28.78,CUST-1193
+ORD-10378,2024-02-18,Bluetooth Speaker,Electronics,East,Bhubaneswar,1,48.52,0,48.52,CUST-3747
+ORD-11048,2024-02-19,Wireless Earbuds Pro,Electronics,East,Bhubaneswar,1,71.31,10,64.18,CUST-3772
+ORD-10238,2024-02-19,Sports Socks 6-Pack,Apparel,Central,Indore,2,13.34,0,26.68,CUST-3749
+ORD-10099,2024-02-20,Hair Growth Serum,Beauty,North,Chandigarh,1,44.11,0,44.11,CUST-3414
+ORD-10313,2024-02-20,Protein Powder 2kg,Sports,North,Delhi,1,39.29,10,35.36,CUST-2002
+ORD-10875,2024-02-20,Plant Pot Ceramic,Home & Garden,West,Pune,1,14.13,20,11.3,CUST-1976
+ORD-10902,2024-02-21,Sports Socks 6-Pack,Apparel,Central,Bhopal,1,13.47,0,13.47,CUST-1886
+ORD-10357,2024-02-21,Sports Socks 6-Pack,Apparel,North,Delhi,1,11.74,0,11.74,CUST-4447
+ORD-10516,2024-02-21,Scented Candle Pack,Home & Garden,South,Chennai,2,21.09,10,37.96,CUST-2405
+ORD-10879,2024-02-22,Running Shoes X7,Sports,East,Kolkata,1,72.54,0,72.54,CUST-3872
+ORD-10558,2024-02-23,Sports Socks 6-Pack,Apparel,Central,Indore,4,12.87,5,48.91,CUST-2868
+ORD-11160,2024-02-24,Hair Growth Serum,Beauty,West,Ahmedabad,2,40.7,0,81.4,CUST-3457
+ORD-10291,2024-02-25,Moisturizer SPF50,Beauty,Central,Nagpur,1,25.91,15,22.02,CUST-2372
+ORD-10975,2024-02-25,Protein Powder 2kg,Sports,South,Kochi,1,40.31,5,38.29,CUST-2140
+ORD-10101,2024-02-26,Wireless Earbuds Pro,Electronics,West,Pune,1,82.3,5,78.18,CUST-3856
+ORD-10765,2024-02-27,Kitchen Knife Set,Home & Garden,North,Jaipur,2,74.95,10,134.91,CUST-3012
+ORD-11020,2024-02-28,Scented Candle Pack,Home & Garden,Central,Indore,2,20.72,10,37.3,CUST-4376
+ORD-10043,2024-02-28,Lip Gloss Set,Beauty,Central,Bhopal,1,16.06,10,14.45,CUST-3881
+ORD-10286,2024-02-29,Water Bottle Insulated,Sports,North,Jaipur,1,21.15,5,20.09,CUST-1563
+ORD-11031,2024-03-01,USB-C Hub,Electronics,North,Chandigarh,1,42.31,10,38.08,CUST-2179
+ORD-10146,2024-03-01,Face Serum Bundle,Beauty,West,Pune,2,58.54,5,111.23,CUST-2265
+ORD-10629,2024-03-01,Wireless Earbuds Pro,Electronics,Central,Indore,4,85.91,5,326.46,CUST-2930
+ORD-10857,2024-03-01,Water Bottle Insulated,Sports,West,Pune,2,25.7,20,41.12,CUST-2283
+ORD-10292,2024-03-02,Moisturizer SPF50,Beauty,South,Kochi,4,28.23,0,112.92,CUST-2117
+ORD-10611,2024-03-03,Face Serum Bundle,Beauty,Central,Bhopal,4,52.32,5,198.82,CUST-3566
+ORD-11014,2024-03-03,Running Shoes X7,Sports,South,Hyderabad,3,73.86,15,188.34,CUST-3481
+ORD-10336,2024-03-04,Face Serum Bundle,Beauty,East,Patna,1,57.75,5,54.86,CUST-4302
+ORD-10169,2024-03-04,Running Shoes X7,Sports,South,Hyderabad,1,81.24,0,81.24,CUST-3070
+ORD-10600,2024-03-04,Moisturizer SPF50,Beauty,Central,Bhopal,1,31.85,15,27.07,CUST-4551
+ORD-11073,2024-03-05,Yoga Mat Premium,Sports,Central,Raipur,5,34.83,10,156.74,CUST-3397
+ORD-10473,2024-03-06,USB-C Hub,Electronics,West,Mumbai,1,41.48,15,35.26,CUST-4623
+ORD-11195,2024-03-08,Protein Powder 2kg,Sports,West,Ahmedabad,1,47.26,5,44.9,CUST-2124
+ORD-10515,2024-03-08,Cotton Bed Sheet Set,Home & Garden,East,Bhubaneswar,2,66.61,20,106.58,CUST-2062
+ORD-10059,2024-03-08,Denim Jeans,Apparel,North,Delhi,2,46.0,15,78.2,CUST-3205
+ORD-10487,2024-03-08,Women's Kurti,Apparel,North,Jaipur,3,27.63,0,82.89,CUST-4550
+ORD-10335,2024-03-08,Kitchen Knife Set,Home & Garden,East,Kolkata,1,90.73,0,90.73,CUST-3168
+ORD-10348,2024-03-08,Plant Pot Ceramic,Home & Garden,East,Patna,2,17.63,0,35.26,CUST-3399
+ORD-10958,2024-03-09,Wireless Earbuds Pro,Electronics,East,Patna,2,84.79,0,169.58,CUST-3447
+ORD-10030,2024-03-09,Lip Gloss Set,Beauty,South,Kochi,3,18.56,5,52.9,CUST-3646
+ORD-10978,2024-03-12,Running Shoes X7,Sports,North,Delhi,3,79.97,0,239.91,CUST-1733
+ORD-10149,2024-03-12,Face Serum Bundle,Beauty,West,Ahmedabad,4,58.9,15,200.26,CUST-2208
+ORD-10301,2024-03-12,Protein Powder 2kg,Sports,West,Mumbai,2,45.19,0,90.38,CUST-4757
+ORD-10702,2024-03-12,Face Serum Bundle,Beauty,West,Mumbai,1,57.35,0,57.35,CUST-4158
+ORD-10819,2024-03-14,Hair Growth Serum,Beauty,West,Ahmedabad,1,46.23,0,46.23,CUST-2439
+ORD-10425,2024-03-16,Face Serum Bundle,Beauty,North,Chandigarh,2,58.28,5,110.73,CUST-1483
+ORD-10459,2024-03-16,Smart Watch X3,Electronics,West,Pune,2,161.57,0,323.14,CUST-4830
+ORD-10529,2024-03-16,Lip Gloss Set,Beauty,South,Chennai,1,20.27,0,20.27,CUST-4374
+ORD-10007,2024-03-17,Lip Gloss Set,Beauty,East,Kolkata,1,19.12,0,19.12,CUST-1326
+ORD-11101,2024-03-17,Lip Gloss Set,Beauty,Central,Raipur,3,21.21,0,63.63,CUST-3201
+ORD-10617,2024-03-19,Running Shoes X7,Sports,West,Surat,4,74.11,10,266.8,CUST-1949
+ORD-10084,2024-03-20,Smart Watch X3,Electronics,West,Pune,1,138.48,0,138.48,CUST-1517
+ORD-10705,2024-03-20,Women's Kurti,Apparel,East,Patna,1,27.09,0,27.09,CUST-1213
+ORD-11039,2024-03-21,Women's Kurti,Apparel,North,Chandigarh,1,28.01,15,23.81,CUST-4595
+ORD-10033,2024-03-21,Women's Kurti,Apparel,North,Delhi,5,29.9,10,134.55,CUST-1681
+ORD-10851,2024-03-22,Yoga Mat Premium,Sports,North,Lucknow,1,33.67,10,30.3,CUST-1215
+ORD-10723,2024-03-22,Cotton Bed Sheet Set,Home & Garden,North,Chandigarh,2,69.64,5,132.32,CUST-3286
+ORD-10860,2024-03-22,Sports Socks 6-Pack,Apparel,East,Bhubaneswar,4,15.32,5,58.22,CUST-1491
+ORD-11191,2024-03-23,Plant Pot Ceramic,Home & Garden,East,Patna,1,17.9,0,17.9,CUST-4295
+ORD-11188,2024-03-23,Denim Jeans,Apparel,East,Bhubaneswar,1,47.61,10,42.85,CUST-2621
+ORD-10370,2024-03-24,Water Bottle Insulated,Sports,South,Kochi,1,25.71,5,24.42,CUST-1617
+ORD-10355,2024-03-24,Face Serum Bundle,Beauty,South,Kochi,1,52.06,0,52.06,CUST-2227
+ORD-10375,2024-03-25,Men's Slim Fit Shirt,Apparel,North,Chandigarh,1,34.58,0,34.58,CUST-4267
+ORD-10437,2024-03-26,Moisturizer SPF50,Beauty,North,Chandigarh,1,32.2,20,25.76,CUST-1583
+ORD-10477,2024-03-26,Bluetooth Speaker,Electronics,East,Kolkata,1,64.65,10,58.19,CUST-3885
+ORD-10069,2024-03-27,USB-C Hub,Electronics,West,Pune,1,42.92,0,42.92,CUST-1205
+ORD-10078,2024-03-27,Scented Candle Pack,Home & Garden,East,Bhubaneswar,1,22.15,0,22.15,CUST-2592
+ORD-10984,2024-03-27,Cotton Bed Sheet Set,Home & Garden,East,Kolkata,2,64.89,5,123.29,CUST-3209
+ORD-10110,2024-03-28,Bluetooth Speaker,Electronics,West,Ahmedabad,3,61.19,5,174.39,CUST-4824
+ORD-10587,2024-03-28,USB-C Hub,Electronics,East,Guwahati,1,40.9,15,34.76,CUST-1998
+ORD-11035,2024-03-28,Kitchen Knife Set,Home & Garden,North,Lucknow,5,88.51,0,442.55,CUST-2570
+ORD-11136,2024-03-28,Scented Candle Pack,Home & Garden,Central,Raipur,1,24.14,15,20.52,CUST-3542
+ORD-10498,2024-03-29,Moisturizer SPF50,Beauty,South,Kochi,3,30.88,20,74.11,CUST-1933
+ORD-10312,2024-03-29,USB-C Hub,Electronics,North,Jaipur,2,42.78,10,77.0,CUST-1985
+ORD-11133,2024-03-30,Kitchen Knife Set,Home & Garden,North,Chandigarh,4,83.06,5,315.63,CUST-3400
+ORD-10673,2024-03-30,Men's Slim Fit Shirt,Apparel,East,Patna,3,33.87,5,96.53,CUST-3325
+ORD-10961,2024-03-31,Scented Candle Pack,Home & Garden,West,Mumbai,1,24.0,10,21.6,CUST-1174
+ORD-10614,2024-03-31,Kitchen Knife Set,Home & Garden,East,Bhubaneswar,1,86.01,10,77.41,CUST-4003
+ORD-10440,2024-03-31,Bluetooth Speaker,Electronics,East,Kolkata,1,64.45,0,64.45,CUST-2069
+ORD-10435,2024-04-01,Women's Kurti,Apparel,West,Pune,1,34.42,0,34.42,CUST-3218
+ORD-10202,2024-04-01,Plant Pot Ceramic,Home & Garden,East,Bhubaneswar,1,22.07,0,22.07,CUST-4172
+ORD-10450,2024-04-01,Plant Pot Ceramic,Home & Garden,West,Mumbai,4,21.78,0,87.12,CUST-1174
+ORD-10900,2024-04-02,Face Serum Bundle,Beauty,North,Chandigarh,1,63.93,0,63.93,CUST-1455
+ORD-10441,2024-04-02,Hair Growth Serum,Beauty,Central,Raipur,2,59.65,0,119.3,CUST-2113
+ORD-10847,2024-04-02,Face Serum Bundle,Beauty,North,Lucknow,1,60.78,5,57.74,CUST-3473
+ORD-10300,2024-04-02,Running Shoes X7,Sports,South,Hyderabad,1,92.71,0,92.71,CUST-3201
+ORD-11127,2024-04-03,Hair Growth Serum,Beauty,South,Kochi,1,57.75,0,57.75,CUST-1372
+ORD-10651,2024-04-03,Cotton Bed Sheet Set,Home & Garden,South,Kochi,1,71.15,0,71.15,CUST-3882
+ORD-11082,2024-04-04,Lip Gloss Set,Beauty,West,Pune,2,22.19,5,42.16,CUST-3732
+ORD-10604,2024-04-04,USB-C Hub,Electronics,North,Delhi,3,49.17,20,118.01,CUST-2889
+ORD-10057,2024-04-04,USB-C Hub,Electronics,Central,Indore,1,49.39,0,49.39,CUST-1444
+ORD-10165,2024-04-04,USB-C Hub,Electronics,West,Surat,1,44.97,5,42.72,CUST-2851
+ORD-10996,2024-04-05,Denim Jeans,Apparel,North,Lucknow,1,58.1,0,58.1,CUST-2749
+ORD-11117,2024-04-05,Moisturizer SPF50,Beauty,Central,Bhopal,1,35.81,0,35.81,CUST-3242
+ORD-10410,2024-04-05,Wireless Earbuds Pro,Electronics,East,Bhubaneswar,1,107.17,5,101.81,CUST-1620
+ORD-10423,2024-04-05,Scented Candle Pack,Home & Garden,North,Delhi,1,27.46,5,26.09,CUST-1489
+ORD-10284,2024-04-06,Plant Pot Ceramic,Home & Garden,East,Guwahati,1,21.77,0,21.77,CUST-3302
+ORD-10223,2024-04-06,Water Bottle Insulated,Sports,South,Kochi,1,30.29,0,30.29,CUST-3195
+ORD-10191,2024-04-06,USB-C Hub,Electronics,North,Jaipur,2,45.22,0,90.44,CUST-2390
+ORD-10373,2024-04-07,USB-C Hub,Electronics,South,Kochi,1,44.52,10,40.07,CUST-1471
+ORD-10038,2024-04-08,Men's Slim Fit Shirt,Apparel,North,Delhi,3,37.46,0,112.38,CUST-4530
+ORD-10340,2024-04-08,Cotton Bed Sheet Set,Home & Garden,South,Kochi,1,68.87,0,68.87,CUST-3047
+ORD-10260,2024-04-08,Lip Gloss Set,Beauty,Central,Bhopal,3,23.04,0,69.12,CUST-1990
+ORD-10889,2024-04-09,Smart Watch X3,Electronics,East,Guwahati,2,161.12,10,290.02,CUST-2233
+ORD-10207,2024-04-10,Running Shoes X7,Sports,West,Mumbai,2,90.86,0,181.72,CUST-2485
+ORD-10434,2024-04-10,Sports Socks 6-Pack,Apparel,North,Lucknow,2,17.22,10,31.0,CUST-1800
+ORD-10665,2024-04-10,Water Bottle Insulated,Sports,West,Pune,1,30.11,0,30.11,CUST-3214
+ORD-10371,2024-04-10,Lip Gloss Set,Beauty,Central,Raipur,1,22.68,15,19.28,CUST-1475
+ORD-11185,2024-04-11,Kitchen Knife Set,Home & Garden,North,Delhi,3,108.31,5,308.68,CUST-1685
+ORD-10401,2024-04-11,Hair Growth Serum,Beauty,East,Bhubaneswar,2,57.35,0,114.7,CUST-3795
+ORD-10884,2024-04-11,Denim Jeans,Apparel,North,Delhi,1,54.19,0,54.19,CUST-3852
+ORD-10983,2024-04-13,Women's Kurti,Apparel,East,Patna,4,30.46,0,121.84,CUST-2279
+ORD-10635,2024-04-13,Wireless Earbuds Pro,Electronics,Central,Raipur,2,101.34,0,202.68,CUST-3170
+ORD-10100,2024-04-13,Men's Slim Fit Shirt,Apparel,East,Kolkata,3,38.93,0,116.79,CUST-2238
+ORD-11178,2024-04-13,Water Bottle Insulated,Sports,Central,Bhopal,1,28.99,0,28.99,CUST-1088
+ORD-10124,2024-04-14,USB-C Hub,Electronics,South,Chennai,2,43.44,15,73.85,CUST-2195
+ORD-10455,2024-04-15,Water Bottle Insulated,Sports,East,Kolkata,5,30.03,0,150.15,CUST-3230
+ORD-10677,2024-04-15,Denim Jeans,Apparel,East,Bhubaneswar,5,55.51,0,277.55,CUST-3090
+ORD-10771,2024-04-15,Water Bottle Insulated,Sports,East,Guwahati,5,26.62,0,133.1,CUST-4134
+ORD-11068,2024-04-15,Cotton Bed Sheet Set,Home & Garden,North,Chandigarh,2,74.26,0,148.52,CUST-3694
+ORD-10547,2024-04-16,Scented Candle Pack,Home & Garden,East,Bhubaneswar,1,27.27,0,27.27,CUST-4860
+ORD-10810,2024-04-16,Denim Jeans,Apparel,West,Pune,1,54.66,0,54.66,CUST-2307
+ORD-10182,2024-04-16,Denim Jeans,Apparel,East,Kolkata,1,59.83,0,59.83,CUST-1334
+ORD-10080,2024-04-17,Women's Kurti,Apparel,North,Jaipur,2,33.03,0,66.06,CUST-2755
+ORD-10334,2024-04-17,Wireless Earbuds Pro,Electronics,North,Jaipur,1,105.44,5,100.17,CUST-3525
+ORD-10695,2024-04-17,Water Bottle Insulated,Sports,East,Patna,1,29.86,10,26.87,CUST-2691
+ORD-10751,2024-04-18,Lip Gloss Set,Beauty,Central,Nagpur,1,24.4,0,24.4,CUST-2559
+ORD-10430,2024-04-18,Smart Watch X3,Electronics,East,Guwahati,1,165.54,15,140.71,CUST-2310
+ORD-10381,2024-04-18,Denim Jeans,Apparel,North,Chandigarh,1,55.08,0,55.08,CUST-2529
+ORD-10460,2024-04-18,Yoga Mat Premium,Sports,North,Lucknow,3,41.51,15,105.85,CUST-1115
+ORD-10939,2024-04-18,Lip Gloss Set,Beauty,South,Kochi,1,22.52,0,22.52,CUST-2439
+ORD-10461,2024-04-18,Lip Gloss Set,Beauty,Central,Bhopal,2,21.84,20,34.94,CUST-4611
+ORD-10605,2024-04-19,Women's Kurti,Apparel,North,Delhi,1,30.63,5,29.1,CUST-4897
+ORD-11034,2024-04-19,Sports Socks 6-Pack,Apparel,South,Bangalore,1,17.75,0,17.75,CUST-1042
+ORD-10645,2024-04-19,Women's Kurti,Apparel,East,Kolkata,1,34.58,0,34.58,CUST-1373
+ORD-10133,2024-04-19,Scented Candle Pack,Home & Garden,Central,Bhopal,1,27.63,0,27.63,CUST-3552
+ORD-10091,2024-04-19,Running Shoes X7,Sports,South,Hyderabad,2,98.16,10,176.69,CUST-2904
+ORD-10041,2024-04-20,Face Serum Bundle,Beauty,South,Hyderabad,1,67.58,15,57.44,CUST-1038
+ORD-10813,2024-04-21,Moisturizer SPF50,Beauty,East,Bhubaneswar,1,35.11,0,35.11,CUST-2817
+ORD-10719,2024-04-21,Cotton Bed Sheet Set,Home & Garden,East,Patna,1,71.4,5,67.83,CUST-1053
+ORD-10295,2024-04-22,Cotton Bed Sheet Set,Home & Garden,West,Ahmedabad,1,76.76,0,76.76,CUST-1575
+ORD-10656,2024-04-22,Water Bottle Insulated,Sports,West,Surat,2,30.56,10,55.01,CUST-2974
+ORD-10773,2024-04-22,Yoga Mat Premium,Sports,South,Chennai,2,42.84,0,85.68,CUST-3646
+ORD-10588,2024-04-23,Smart Watch X3,Electronics,West,Ahmedabad,1,180.66,0,180.66,CUST-2050
+ORD-10589,2024-04-23,Women's Kurti,Apparel,West,Mumbai,4,33.85,0,135.4,CUST-4288
+ORD-11120,2024-04-23,Men's Slim Fit Shirt,Apparel,East,Guwahati,2,37.98,5,72.16,CUST-1365
+ORD-10540,2024-04-23,Protein Powder 2kg,Sports,West,Surat,1,47.62,5,45.24,CUST-4714
+ORD-11162,2024-04-23,Smart Watch X3,Electronics,South,Chennai,3,160.4,10,433.08,CUST-1224
+ORD-11200,2024-04-24,Plant Pot Ceramic,Home & Garden,West,Surat,1,19.32,10,17.39,CUST-2756
+ORD-10557,2024-04-25,Wireless Earbuds Pro,Electronics,North,Jaipur,1,104.3,10,93.87,CUST-4243
+ORD-10704,2024-04-25,Protein Powder 2kg,Sports,East,Patna,4,48.91,5,185.86,CUST-4050
+ORD-10563,2024-04-26,Cotton Bed Sheet Set,Home & Garden,North,Chandigarh,2,70.05,0,140.1,CUST-4795
+ORD-10947,2024-04-26,Kitchen Knife Set,Home & Garden,North,Lucknow,1,103.35,5,98.18,CUST-2002
+ORD-10998,2024-04-26,Women's Kurti,Apparel,South,Kochi,1,32.83,0,32.83,CUST-4127
+ORD-10755,2024-04-27,Lip Gloss Set,Beauty,East,Bhubaneswar,5,24.75,0,123.75,CUST-1253
+ORD-10591,2024-04-27,USB-C Hub,Electronics,North,Delhi,2,43.86,5,83.33,CUST-1873
+ORD-10180,2024-04-27,Denim Jeans,Apparel,East,Kolkata,1,58.71,0,58.71,CUST-4056
+ORD-10263,2024-04-28,Yoga Mat Premium,Sports,East,Guwahati,1,39.01,0,39.01,CUST-4871
+ORD-10067,2024-04-28,Sports Socks 6-Pack,Apparel,West,Mumbai,1,18.3,5,17.39,CUST-3942
+ORD-10727,2024-04-28,Scented Candle Pack,Home & Garden,West,Ahmedabad,2,26.71,0,53.42,CUST-4136
+ORD-10833,2024-04-28,Denim Jeans,Apparel,South,Hyderabad,2,56.62,0,113.24,CUST-1865
+ORD-10022,2024-04-28,Moisturizer SPF50,Beauty,North,Chandigarh,3,36.95,0,110.85,CUST-2990
+ORD-10920,2024-04-28,Bluetooth Speaker,Electronics,North,Jaipur,1,67.78,0,67.78,CUST-4925
+ORD-10931,2024-04-28,Women's Kurti,Apparel,Central,Indore,1,29.74,15,25.28,CUST-4147
+ORD-10431,2024-04-29,Face Serum Bundle,Beauty,West,Ahmedabad,1,64.99,0,64.99,CUST-1914
+ORD-10153,2024-04-30,Water Bottle Insulated,Sports,East,Patna,4,27.46,0,109.84,CUST-4374
+ORD-10577,2024-05-01,Smart Watch X3,Electronics,Central,Raipur,1,197.67,5,187.79,CUST-4956
+ORD-10845,2024-05-01,Denim Jeans,Apparel,South,Kochi,2,63.71,5,121.05,CUST-2195
+ORD-10776,2024-05-02,Protein Powder 2kg,Sports,Central,Nagpur,1,58.42,15,49.66,CUST-4262
+ORD-10520,2024-05-02,Lip Gloss Set,Beauty,North,Lucknow,1,26.74,0,26.74,CUST-3398
+ORD-10791,2024-05-03,Moisturizer SPF50,Beauty,South,Hyderabad,1,38.24,5,36.33,CUST-4797
+ORD-10802,2024-05-03,Women's Kurti,Apparel,West,Surat,1,33.1,10,29.79,CUST-2262
+ORD-10666,2024-05-03,Smart Watch X3,Electronics,East,Guwahati,3,197.3,0,591.9,CUST-1493
+ORD-10761,2024-05-03,Denim Jeans,Apparel,Central,Indore,1,63.31,5,60.14,CUST-1754
+ORD-10590,2024-05-03,Men's Slim Fit Shirt,Apparel,South,Chennai,1,45.15,0,45.15,CUST-1337
+ORD-10867,2024-05-04,USB-C Hub,Electronics,Central,Indore,1,46.94,5,44.59,CUST-2026
+ORD-10699,2024-05-04,Water Bottle Insulated,Sports,North,Delhi,1,30.69,0,30.69,CUST-4274
+ORD-10876,2024-05-04,Kitchen Knife Set,Home & Garden,South,Hyderabad,1,121.8,10,109.62,CUST-4959
+ORD-10005,2024-05-04,Bluetooth Speaker,Electronics,South,Hyderabad,3,76.83,10,207.44,CUST-3988
+ORD-11110,2024-05-04,Bluetooth Speaker,Electronics,North,Jaipur,4,75.29,0,301.16,CUST-2512
+ORD-10006,2024-05-04,Plant Pot Ceramic,Home & Garden,East,Guwahati,1,21.91,5,20.81,CUST-4626
+ORD-10319,2024-05-05,Moisturizer SPF50,Beauty,South,Kochi,1,36.12,10,32.51,CUST-1591
+ORD-11157,2024-05-05,Denim Jeans,Apparel,West,Pune,5,62.21,0,311.05,CUST-2023
+ORD-10112,2024-05-06,Smart Watch X3,Electronics,North,Lucknow,2,198.76,15,337.89,CUST-2798
+ORD-10210,2024-05-06,Smart Watch X3,Electronics,East,Bhubaneswar,2,178.51,0,357.02,CUST-3837
+ORD-10668,2024-05-06,Lip Gloss Set,Beauty,East,Patna,1,24.23,0,24.23,CUST-4926
+ORD-11165,2024-05-06,Plant Pot Ceramic,Home & Garden,South,Kochi,3,23.1,0,69.3,CUST-4840
+ORD-10506,2024-05-07,Face Serum Bundle,Beauty,West,Mumbai,1,68.02,0,68.02,CUST-3343
+ORD-10203,2024-05-07,Hair Growth Serum,Beauty,West,Mumbai,3,64.46,0,193.38,CUST-1387
+ORD-10354,2024-05-07,Women's Kurti,Apparel,Central,Bhopal,2,33.4,0,66.8,CUST-1568
+ORD-10730,2024-05-07,Water Bottle Insulated,Sports,North,Lucknow,1,33.1,5,31.44,CUST-2130
+ORD-10731,2024-05-08,Women's Kurti,Apparel,East,Bhubaneswar,1,35.04,0,35.04,CUST-2085
+ORD-10959,2024-05-08,Men's Slim Fit Shirt,Apparel,West,Ahmedabad,1,42.7,5,40.56,CUST-1485
+ORD-10601,2024-05-09,Lip Gloss Set,Beauty,Central,Nagpur,2,25.41,0,50.82,CUST-1020
+ORD-11088,2024-05-09,USB-C Hub,Electronics,West,Surat,3,54.11,10,146.1,CUST-4992
+ORD-10032,2024-05-10,Plant Pot Ceramic,Home & Garden,North,Chandigarh,1,21.76,15,18.5,CUST-2815
+ORD-10935,2024-05-10,Running Shoes X7,Sports,West,Mumbai,1,99.19,10,89.27,CUST-2826
+ORD-10255,2024-05-10,Denim Jeans,Apparel,North,Lucknow,3,63.62,10,171.77,CUST-1116
+ORD-10683,2024-05-10,Water Bottle Insulated,Sports,East,Kolkata,1,30.96,0,30.96,CUST-4837
+ORD-10318,2024-05-11,Lip Gloss Set,Beauty,Central,Raipur,3,24.45,0,73.35,CUST-1611
+ORD-10671,2024-05-11,Water Bottle Insulated,Sports,West,Ahmedabad,3,31.76,10,85.75,CUST-1803
+ORD-11106,2024-05-11,USB-C Hub,Electronics,South,Chennai,1,54.27,10,48.84,CUST-3382
+ORD-10343,2024-05-11,Women's Kurti,Apparel,East,Kolkata,1,37.24,0,37.24,CUST-1848
+ORD-10598,2024-05-11,Moisturizer SPF50,Beauty,East,Patna,3,37.4,0,112.2,CUST-3706
+ORD-10176,2024-05-11,Men's Slim Fit Shirt,Apparel,North,Jaipur,1,41.32,10,37.19,CUST-2505
+ORD-11096,2024-05-12,Men's Slim Fit Shirt,Apparel,Central,Nagpur,1,43.39,10,39.05,CUST-2777
+ORD-10834,2024-05-12,Yoga Mat Premium,Sports,East,Bhubaneswar,2,46.5,0,93.0,CUST-2708
+ORD-10603,2024-05-12,Protein Powder 2kg,Sports,South,Bangalore,1,54.15,10,48.74,CUST-1795
+ORD-10953,2024-05-12,Yoga Mat Premium,Sports,West,Pune,2,46.71,10,84.08,CUST-3805
+ORD-10843,2024-05-13,Kitchen Knife Set,Home & Garden,South,Kochi,2,110.31,0,220.62,CUST-4269
+ORD-10886,2024-05-13,Sports Socks 6-Pack,Apparel,South,Bangalore,1,18.85,0,18.85,CUST-1734
+ORD-10388,2024-05-13,USB-C Hub,Electronics,East,Patna,3,52.99,0,158.97,CUST-4369
+ORD-10240,2024-05-13,Plant Pot Ceramic,Home & Garden,North,Delhi,1,23.19,0,23.19,CUST-4889
+ORD-11017,2024-05-14,Plant Pot Ceramic,Home & Garden,South,Kochi,4,24.18,0,96.72,CUST-4835
+ORD-10785,2024-05-14,Denim Jeans,Apparel,West,Ahmedabad,1,58.82,0,58.82,CUST-1730
+ORD-10868,2024-05-14,Plant Pot Ceramic,Home & Garden,North,Jaipur,1,23.17,15,19.69,CUST-3722
+ORD-10903,2024-05-14,Denim Jeans,Apparel,East,Guwahati,1,65.3,5,62.04,CUST-2010
+ORD-10722,2024-05-14,Moisturizer SPF50,Beauty,North,Chandigarh,5,35.35,5,167.91,CUST-3177
+ORD-10593,2024-05-14,Scented Candle Pack,Home & Garden,East,Kolkata,2,27.36,0,54.72,CUST-2358
+ORD-10015,2024-05-14,Water Bottle Insulated,Sports,Central,Bhopal,2,29.42,0,58.84,CUST-1449
+ORD-10050,2024-05-15,Lip Gloss Set,Beauty,Central,Nagpur,4,24.02,0,96.08,CUST-1421
+ORD-10016,2024-05-15,Running Shoes X7,Sports,East,Guwahati,2,98.91,5,187.93,CUST-2917
+ORD-10621,2024-05-15,Cotton Bed Sheet Set,Home & Garden,East,Patna,2,87.09,0,174.18,CUST-2030
+ORD-10168,2024-05-16,USB-C Hub,Electronics,East,Guwahati,1,47.0,5,44.65,CUST-1269
+ORD-10118,2024-05-16,Yoga Mat Premium,Sports,South,Kochi,1,47.22,10,42.5,CUST-3253
+ORD-10690,2024-05-16,Kitchen Knife Set,Home & Garden,East,Kolkata,1,110.94,0,110.94,CUST-2243
+ORD-10669,2024-05-16,Sports Socks 6-Pack,Apparel,South,Bangalore,1,18.01,5,17.11,CUST-2524
+ORD-11001,2024-05-16,Scented Candle Pack,Home & Garden,Central,Nagpur,2,28.33,0,56.66,CUST-1616
+ORD-11098,2024-05-16,Men's Slim Fit Shirt,Apparel,Central,Raipur,1,45.36,5,43.09,CUST-2246
+ORD-10494,2024-05-17,USB-C Hub,Electronics,Central,Nagpur,3,53.34,10,144.02,CUST-4595
+ORD-10856,2024-05-18,Face Serum Bundle,Beauty,South,Hyderabad,3,66.56,5,189.7,CUST-2888
+ORD-10599,2024-05-18,Wireless Earbuds Pro,Electronics,East,Bhubaneswar,1,111.39,10,100.25,CUST-3235
+ORD-10058,2024-05-19,Sports Socks 6-Pack,Apparel,South,Hyderabad,1,20.35,0,20.35,CUST-4684
+ORD-10369,2024-05-19,Wireless Earbuds Pro,Electronics,North,Chandigarh,2,113.71,5,216.05,CUST-3356
+ORD-10235,2024-05-19,Face Serum Bundle,Beauty,West,Surat,1,70.41,10,63.37,CUST-3234
+ORD-10072,2024-05-20,Women's Kurti,Apparel,South,Bangalore,2,35.12,0,70.24,CUST-2012
+ORD-10027,2024-05-21,Water Bottle Insulated,Sports,North,Delhi,1,33.52,10,30.17,CUST-1290
+ORD-10729,2024-05-21,Smart Watch X3,Electronics,Central,Nagpur,2,203.88,0,407.76,CUST-2230
+ORD-10607,2024-05-23,Kitchen Knife Set,Home & Garden,South,Hyderabad,2,107.06,5,203.41,CUST-4308
+ORD-10896,2024-05-23,Denim Jeans,Apparel,East,Guwahati,1,64.76,0,64.76,CUST-4190
+ORD-10855,2024-05-23,Smart Watch X3,Electronics,North,Lucknow,4,186.9,15,635.46,CUST-4515
+ORD-10945,2024-05-23,Smart Watch X3,Electronics,West,Ahmedabad,3,183.03,5,521.64,CUST-2898
+ORD-10622,2024-05-24,Cotton Bed Sheet Set,Home & Garden,Central,Bhopal,2,79.95,10,143.91,CUST-2994
+ORD-10853,2024-05-24,Water Bottle Insulated,Sports,South,Kochi,1,29.7,10,26.73,CUST-1048
+ORD-10901,2024-05-24,Plant Pot Ceramic,Home & Garden,South,Bangalore,3,21.65,0,64.95,CUST-1642
+ORD-10562,2024-05-25,Yoga Mat Premium,Sports,East,Guwahati,1,44.86,0,44.86,CUST-4810
+ORD-10014,2024-05-25,Water Bottle Insulated,Sports,West,Ahmedabad,2,31.12,5,59.13,CUST-2482
+ORD-10643,2024-05-25,Lip Gloss Set,Beauty,West,Surat,2,26.61,5,50.56,CUST-4063
+ORD-10298,2024-05-26,USB-C Hub,Electronics,South,Bangalore,1,50.4,10,45.36,CUST-3881
+ORD-10974,2024-05-26,Cotton Bed Sheet Set,Home & Garden,South,Chennai,2,87.02,0,174.04,CUST-2489
+ORD-11079,2024-05-27,Lip Gloss Set,Beauty,South,Kochi,1,24.33,0,24.33,CUST-2408
+ORD-11011,2024-05-28,Denim Jeans,Apparel,West,Pune,4,60.14,0,240.56,CUST-1876
+ORD-11134,2024-05-28,USB-C Hub,Electronics,North,Chandigarh,1,49.63,0,49.63,CUST-3604
+ORD-10880,2024-05-28,Running Shoes X7,Sports,North,Delhi,4,105.94,0,423.76,CUST-3503
+ORD-10132,2024-05-28,Hair Growth Serum,Beauty,Central,Raipur,1,67.11,0,67.11,CUST-1590
+ORD-11097,2024-05-28,Smart Watch X3,Electronics,South,Chennai,2,193.24,15,328.51,CUST-1236
+ORD-10214,2024-05-29,Plant Pot Ceramic,Home & Garden,South,Hyderabad,3,22.67,0,68.01,CUST-1663
+ORD-11113,2024-05-29,Plant Pot Ceramic,Home & Garden,North,Delhi,2,22.5,0,45.0,CUST-1642
+ORD-11112,2024-05-29,Kitchen Knife Set,Home & Garden,West,Surat,3,106.92,0,320.76,CUST-3912
+ORD-10831,2024-05-29,Cotton Bed Sheet Set,Home & Garden,West,Ahmedabad,1,87.13,15,74.06,CUST-1003
+ORD-10469,2024-05-29,Wireless Earbuds Pro,Electronics,Central,Raipur,3,118.28,5,337.1,CUST-1745
+ORD-10125,2024-05-30,Men's Slim Fit Shirt,Apparel,West,Surat,3,47.47,0,142.41,CUST-3257
+ORD-10174,2024-05-30,Running Shoes X7,Sports,East,Patna,2,99.33,10,178.79,CUST-4854
+ORD-11095,2024-05-31,Scented Candle Pack,Home & Garden,Central,Indore,4,28.7,10,103.32,CUST-3939
+ORD-10777,2024-05-31,Yoga Mat Premium,Sports,West,Mumbai,1,45.54,5,43.26,CUST-1349
+ORD-10109,2024-05-31,Sports Socks 6-Pack,Apparel,South,Chennai,1,19.51,5,18.53,CUST-2859
+ORD-10881,2024-05-31,Yoga Mat Premium,Sports,West,Mumbai,3,41.3,0,123.9,CUST-4273
+ORD-11033,2024-05-31,Protein Powder 2kg,Sports,South,Kochi,3,52.41,20,125.78,CUST-1964
+ORD-10543,2024-05-31,USB-C Hub,Electronics,West,Mumbai,3,49.25,5,140.36,CUST-2744
+ORD-11090,2024-06-01,USB-C Hub,Electronics,Central,Indore,1,50.26,0,50.26,CUST-3072
+ORD-11047,2024-06-01,Yoga Mat Premium,Sports,West,Ahmedabad,2,46.67,0,93.34,CUST-4979
+ORD-11072,2024-06-01,Women's Kurti,Apparel,North,Lucknow,3,34.34,0,103.02,CUST-1477
+ORD-10745,2024-06-01,Sports Socks 6-Pack,Apparel,North,Delhi,4,18.66,5,70.91,CUST-1638
+ORD-10216,2024-06-02,Women's Kurti,Apparel,Central,Nagpur,1,37.92,0,37.92,CUST-4708
+ORD-10664,2024-06-02,Denim Jeans,Apparel,Central,Raipur,1,67.73,0,67.73,CUST-2629
+ORD-10159,2024-06-03,Lip Gloss Set,Beauty,North,Lucknow,1,24.42,10,21.98,CUST-2862
+ORD-10152,2024-06-03,Plant Pot Ceramic,Home & Garden,South,Hyderabad,2,24.59,15,41.8,CUST-1443
+ORD-10888,2024-06-03,Running Shoes X7,Sports,North,Lucknow,2,102.52,15,174.28,CUST-3500
+ORD-10586,2024-06-03,Moisturizer SPF50,Beauty,North,Jaipur,5,41.01,20,164.04,CUST-1036
+ORD-11067,2024-06-03,Bluetooth Speaker,Electronics,West,Ahmedabad,3,73.07,0,219.21,CUST-1023
+ORD-10190,2024-06-04,Hair Growth Serum,Beauty,North,Jaipur,3,69.35,0,208.05,CUST-4459
+ORD-10638,2024-06-04,Moisturizer SPF50,Beauty,East,Guwahati,1,35.9,5,34.1,CUST-1029
+ORD-10156,2024-06-04,Lip Gloss Set,Beauty,West,Surat,2,26.93,10,48.47,CUST-3682
+ORD-10890,2024-06-04,Lip Gloss Set,Beauty,South,Bangalore,1,28.01,20,22.41,CUST-3535
+ORD-10694,2024-06-04,Yoga Mat Premium,Sports,West,Surat,3,43.45,0,130.35,CUST-3561
+ORD-10226,2024-06-05,Men's Slim Fit Shirt,Apparel,East,Kolkata,1,45.27,5,43.01,CUST-2529
+ORD-10989,2024-06-05,Water Bottle Insulated,Sports,North,Lucknow,2,34.62,0,69.24,CUST-2248
+ORD-10667,2024-06-05,Men's Slim Fit Shirt,Apparel,South,Chennai,1,43.38,5,41.21,CUST-2332
+ORD-10963,2024-06-05,Wireless Earbuds Pro,Electronics,West,Mumbai,4,111.47,15,379.0,CUST-1756
+ORD-10330,2024-06-06,Water Bottle Insulated,Sports,East,Patna,1,34.16,15,29.04,CUST-3628
+ORD-11009,2024-06-06,Running Shoes X7,Sports,North,Delhi,2,109.46,15,186.08,CUST-4815
+ORD-10538,2024-06-06,USB-C Hub,Electronics,South,Chennai,1,52.89,10,47.6,CUST-4405
+ORD-10763,2024-06-06,Scented Candle Pack,Home & Garden,South,Hyderabad,1,28.39,0,28.39,CUST-1107
+ORD-10106,2024-06-06,Cotton Bed Sheet Set,Home & Garden,South,Kochi,1,85.68,0,85.68,CUST-3329
+ORD-10783,2024-06-07,Plant Pot Ceramic,Home & Garden,North,Delhi,1,23.56,5,22.38,CUST-3283
+ORD-10320,2024-06-07,Plant Pot Ceramic,Home & Garden,Central,Raipur,5,23.6,0,118.0,CUST-1994
+ORD-10142,2024-06-07,Scented Candle Pack,Home & Garden,West,Surat,3,28.45,0,85.35,CUST-2979
+ORD-10630,2024-06-07,Kitchen Knife Set,Home & Garden,North,Jaipur,2,122.5,10,220.5,CUST-1744
+ORD-10709,2024-06-08,Smart Watch X3,Electronics,North,Chandigarh,2,204.08,0,408.16,CUST-1953
+ORD-10580,2024-06-09,Protein Powder 2kg,Sports,South,Bangalore,5,54.5,15,231.62,CUST-4010
+ORD-10185,2024-06-09,Moisturizer SPF50,Beauty,North,Jaipur,5,36.21,0,181.05,CUST-4872
+ORD-10930,2024-06-09,Yoga Mat Premium,Sports,North,Delhi,2,48.97,0,97.94,CUST-2836
+ORD-10045,2024-06-09,Running Shoes X7,Sports,South,Chennai,2,98.25,0,196.5,CUST-1862
+ORD-10682,2024-06-09,Denim Jeans,Apparel,East,Guwahati,1,61.7,0,61.7,CUST-3980
+ORD-11130,2024-06-10,Smart Watch X3,Electronics,South,Chennai,1,192.27,0,192.27,CUST-2538
+ORD-10909,2024-06-10,Denim Jeans,Apparel,West,Mumbai,5,64.61,0,323.05,CUST-3880
+ORD-11174,2024-06-10,Smart Watch X3,Electronics,East,Kolkata,2,201.02,0,402.04,CUST-1873
+ORD-10976,2024-06-10,Denim Jeans,Apparel,East,Guwahati,1,66.72,15,56.71,CUST-2984
+ORD-10225,2024-06-11,Water Bottle Insulated,Sports,East,Bhubaneswar,2,30.33,20,48.53,CUST-1277
+ORD-11119,2024-06-11,Hair Growth Serum,Beauty,West,Surat,3,68.46,0,205.38,CUST-1567
+ORD-10912,2024-06-12,Sports Socks 6-Pack,Apparel,East,Bhubaneswar,3,18.18,10,49.09,CUST-4013
+ORD-11145,2024-06-12,Bluetooth Speaker,Electronics,East,Guwahati,2,76.15,10,137.07,CUST-4389
+ORD-10927,2024-06-12,Running Shoes X7,Sports,South,Kochi,4,105.96,0,423.84,CUST-3192
+ORD-10993,2024-06-13,Protein Powder 2kg,Sports,South,Hyderabad,1,56.61,15,48.12,CUST-1826
+ORD-10936,2024-06-13,Lip Gloss Set,Beauty,North,Delhi,2,24.72,0,49.44,CUST-4200
+ORD-10872,2024-06-13,Moisturizer SPF50,Beauty,South,Chennai,1,41.19,0,41.19,CUST-4445
+ORD-10310,2024-06-13,Water Bottle Insulated,Sports,West,Mumbai,5,32.29,5,153.38,CUST-2737
+ORD-10639,2024-06-13,Denim Jeans,Apparel,East,Kolkata,1,61.92,10,55.73,CUST-2674
+ORD-10062,2024-06-13,Moisturizer SPF50,Beauty,East,Bhubaneswar,1,41.73,5,39.64,CUST-4697
+ORD-10528,2024-06-14,Hair Growth Serum,Beauty,West,Pune,1,59.83,5,56.84,CUST-1926
+ORD-10941,2024-06-14,Plant Pot Ceramic,Home & Garden,South,Kochi,2,23.07,10,41.53,CUST-3449
+ORD-10493,2024-06-15,Sports Socks 6-Pack,Apparel,East,Guwahati,1,18.39,5,17.47,CUST-3386
+ORD-10150,2024-06-15,Hair Growth Serum,Beauty,West,Surat,5,61.25,15,260.31,CUST-4523
+ORD-10618,2024-06-15,Bluetooth Speaker,Electronics,South,Bangalore,1,74.33,15,63.18,CUST-2479
+ORD-10602,2024-06-15,Denim Jeans,Apparel,East,Kolkata,1,67.57,15,57.43,CUST-2408
+ORD-10380,2024-06-16,Lip Gloss Set,Beauty,West,Pune,3,26.84,0,80.52,CUST-3516
+ORD-10488,2024-06-16,Kitchen Knife Set,Home & Garden,East,Bhubaneswar,1,109.11,15,92.74,CUST-3925
+ORD-10688,2024-06-16,Face Serum Bundle,Beauty,East,Bhubaneswar,5,73.75,0,368.75,CUST-3447
+ORD-10065,2024-06-16,Yoga Mat Premium,Sports,East,Patna,2,46.45,0,92.9,CUST-4352
+ORD-10387,2024-06-16,Women's Kurti,Apparel,South,Kochi,2,37.97,0,75.94,CUST-3092
+ORD-10237,2024-06-16,Scented Candle Pack,Home & Garden,North,Jaipur,1,27.7,10,24.93,CUST-2444
+ORD-10324,2024-06-16,Wireless Earbuds Pro,Electronics,North,Chandigarh,5,109.82,20,439.28,CUST-2961
+ORD-10670,2024-06-17,Lip Gloss Set,Beauty,Central,Indore,1,26.28,20,21.02,CUST-3809
+ORD-10657,2024-06-17,USB-C Hub,Electronics,South,Kochi,2,56.1,5,106.59,CUST-1941
+ORD-10467,2024-06-17,Kitchen Knife Set,Home & Garden,East,Bhubaneswar,2,118.15,10,212.67,CUST-3513
+ORD-10145,2024-06-17,Moisturizer SPF50,Beauty,West,Pune,2,38.07,5,72.33,CUST-3543
+ORD-11170,2024-06-18,Kitchen Knife Set,Home & Garden,South,Hyderabad,1,125.79,0,125.79,CUST-3693
+ORD-10965,2024-06-18,Lip Gloss Set,Beauty,North,Chandigarh,2,24.19,10,43.54,CUST-4126
+ORD-10697,2024-06-18,Face Serum Bundle,Beauty,West,Surat,1,65.99,0,65.99,CUST-3191
+ORD-11070,2024-06-18,Cotton Bed Sheet Set,Home & Garden,West,Mumbai,1,77.92,0,77.92,CUST-1065
+ORD-10289,2024-06-18,Denim Jeans,Apparel,North,Delhi,4,61.61,10,221.8,CUST-1720
+ORD-10023,2024-06-19,Bluetooth Speaker,Electronics,Central,Bhopal,1,77.68,0,77.68,CUST-2085
+ORD-10111,2024-06-19,Protein Powder 2kg,Sports,South,Bangalore,2,62.31,10,112.16,CUST-1292
+ORD-10020,2024-06-19,Men's Slim Fit Shirt,Apparel,East,Bhubaneswar,1,43.02,15,36.57,CUST-4778
+ORD-10417,2024-06-20,Denim Jeans,Apparel,South,Bangalore,3,69.71,10,188.22,CUST-1068
+ORD-10917,2024-06-20,Face Serum Bundle,Beauty,East,Guwahati,1,66.49,0,66.49,CUST-2991
+ORD-10897,2024-06-20,USB-C Hub,Electronics,South,Chennai,1,51.26,0,51.26,CUST-4651
+ORD-10270,2024-06-20,Smart Watch X3,Electronics,North,Lucknow,3,195.59,0,586.77,CUST-4658
+ORD-10251,2024-06-20,Men's Slim Fit Shirt,Apparel,South,Bangalore,3,42.79,0,128.37,CUST-4556
+ORD-11022,2024-06-21,Hair Growth Serum,Beauty,South,Chennai,3,66.46,0,199.38,CUST-2816
+ORD-10968,2024-06-21,USB-C Hub,Electronics,North,Lucknow,5,51.36,0,256.8,CUST-2669
+ORD-11071,2024-06-21,Protein Powder 2kg,Sports,Central,Bhopal,1,55.17,0,55.17,CUST-4449
+ORD-11189,2024-06-22,Protein Powder 2kg,Sports,South,Kochi,2,62.56,0,125.12,CUST-3255
+ORD-10144,2024-06-22,Cotton Bed Sheet Set,Home & Garden,South,Chennai,4,87.8,10,316.08,CUST-4698
+ORD-10742,2024-06-22,Women's Kurti,Apparel,East,Bhubaneswar,1,35.03,0,35.03,CUST-3804
+ORD-10037,2024-06-23,Women's Kurti,Apparel,North,Lucknow,1,36.88,0,36.88,CUST-4492
+ORD-10017,2024-06-23,Men's Slim Fit Shirt,Apparel,South,Chennai,2,42.68,10,76.82,CUST-4075
+ORD-10503,2024-06-24,Water Bottle Insulated,Sports,North,Delhi,4,33.55,0,134.2,CUST-4373
+ORD-10085,2024-06-25,Kitchen Knife Set,Home & Garden,East,Bhubaneswar,1,112.42,0,112.42,CUST-3481
+ORD-10762,2024-06-25,Hair Growth Serum,Beauty,West,Pune,2,67.75,10,121.95,CUST-2695
+ORD-10047,2024-06-25,Bluetooth Speaker,Electronics,East,Patna,1,75.91,0,75.91,CUST-2072
+ORD-10103,2024-06-26,Plant Pot Ceramic,Home & Garden,South,Chennai,1,24.74,0,24.74,CUST-1267
+ORD-10254,2024-06-26,Face Serum Bundle,Beauty,North,Lucknow,2,66.84,5,127.0,CUST-3424
+ORD-11040,2024-06-26,Plant Pot Ceramic,Home & Garden,North,Lucknow,2,23.14,0,46.28,CUST-2283
+ORD-10376,2024-06-27,Cotton Bed Sheet Set,Home & Garden,East,Bhubaneswar,2,83.57,0,167.14,CUST-3515
+ORD-10411,2024-06-27,Scented Candle Pack,Home & Garden,East,Guwahati,3,27.91,0,83.73,CUST-4082
+ORD-11043,2024-06-27,Scented Candle Pack,Home & Garden,Central,Indore,2,29.85,15,50.74,CUST-3276
+ORD-11029,2024-06-27,Scented Candle Pack,Home & Garden,East,Bhubaneswar,1,29.26,15,24.87,CUST-1480
+ORD-10405,2024-06-27,Yoga Mat Premium,Sports,North,Lucknow,2,47.34,0,94.68,CUST-1373
+ORD-10123,2024-06-27,Sports Socks 6-Pack,Apparel,West,Pune,1,17.97,0,17.97,CUST-1920
+ORD-10167,2024-06-28,Plant Pot Ceramic,Home & Garden,East,Kolkata,1,23.31,0,23.31,CUST-3810
+ORD-10642,2024-06-28,Women's Kurti,Apparel,East,Patna,2,36.29,20,58.06,CUST-3366
+ORD-10136,2024-06-28,Water Bottle Insulated,Sports,West,Surat,5,33.84,5,160.74,CUST-1411
+ORD-10691,2024-06-28,Wireless Earbuds Pro,Electronics,North,Chandigarh,1,116.41,0,116.41,CUST-4776
+ORD-10308,2024-06-28,Scented Candle Pack,Home & Garden,South,Kochi,1,31.88,0,31.88,CUST-1328
+ORD-10707,2024-06-28,Denim Jeans,Apparel,North,Chandigarh,1,60.22,10,54.2,CUST-2946
+ORD-10086,2024-06-29,Sports Socks 6-Pack,Apparel,Central,Nagpur,3,18.44,0,55.32,CUST-3370
+ORD-10060,2024-06-29,Protein Powder 2kg,Sports,South,Chennai,4,62.42,5,237.2,CUST-3717
+ORD-10217,2024-06-29,Men's Slim Fit Shirt,Apparel,North,Jaipur,1,48.47,10,43.62,CUST-4623
+ORD-10644,2024-06-29,Water Bottle Insulated,Sports,South,Bangalore,1,32.53,10,29.28,CUST-4280
+ORD-10584,2024-06-30,Hair Growth Serum,Beauty,East,Bhubaneswar,2,67.96,0,135.92,CUST-3224
+ORD-10083,2024-06-30,Bluetooth Speaker,Electronics,East,Kolkata,5,76.11,5,361.52,CUST-4199
+ORD-10418,2024-06-30,Denim Jeans,Apparel,North,Lucknow,1,69.38,15,58.97,CUST-2630
+ORD-10981,2024-07-01,Women's Kurti,Apparel,South,Chennai,4,32.62,0,130.48,CUST-4747
+ORD-10754,2024-07-01,Men's Slim Fit Shirt,Apparel,South,Kochi,1,41.66,0,41.66,CUST-2441
+ORD-10823,2024-07-01,Cotton Bed Sheet Set,Home & Garden,North,Chandigarh,3,83.07,10,224.29,CUST-2783
+ORD-11163,2024-07-01,Moisturizer SPF50,Beauty,East,Guwahati,1,38.86,5,36.92,CUST-2207
+ORD-10134,2024-07-02,Cotton Bed Sheet Set,Home & Garden,East,Patna,3,86.58,0,259.74,CUST-2297
+ORD-10282,2024-07-02,Hair Growth Serum,Beauty,East,Patna,1,63.72,0,63.72,CUST-4669
+ORD-10703,2024-07-02,Plant Pot Ceramic,Home & Garden,North,Delhi,1,23.52,0,23.52,CUST-3727
+ORD-10820,2024-07-02,Kitchen Knife Set,Home & Garden,South,Bangalore,1,110.62,5,105.09,CUST-3080
+ORD-10181,2024-07-03,Men's Slim Fit Shirt,Apparel,North,Jaipur,1,41.66,0,41.66,CUST-2328
+ORD-10195,2024-07-03,Denim Jeans,Apparel,West,Surat,2,66.83,5,126.98,CUST-3558
+ORD-11037,2024-07-03,Water Bottle Insulated,Sports,East,Patna,5,33.7,15,143.22,CUST-3450
+ORD-11182,2024-07-03,Running Shoes X7,Sports,West,Pune,2,103.91,0,207.82,CUST-2759
+ORD-10908,2024-07-03,Moisturizer SPF50,Beauty,North,Delhi,1,38.8,0,38.8,CUST-2881
+ORD-10395,2024-07-03,Face Serum Bundle,Beauty,Central,Bhopal,2,65.21,0,130.42,CUST-2319
+ORD-10769,2024-07-03,Water Bottle Insulated,Sports,South,Chennai,2,33.12,5,62.93,CUST-2614
+ORD-10784,2024-07-04,Protein Powder 2kg,Sports,North,Chandigarh,1,55.31,0,55.31,CUST-1132
+ORD-10594,2024-07-04,Smart Watch X3,Electronics,North,Delhi,1,181.46,0,181.46,CUST-4365
+ORD-11193,2024-07-04,Lip Gloss Set,Beauty,Central,Indore,3,25.24,5,71.93,CUST-4218
+ORD-11142,2024-07-05,Water Bottle Insulated,Sports,East,Patna,1,31.28,5,29.72,CUST-1065
+ORD-10827,2024-07-05,Cotton Bed Sheet Set,Home & Garden,South,Chennai,1,86.03,10,77.43,CUST-4699
+ORD-10828,2024-07-05,Wireless Earbuds Pro,Electronics,West,Pune,1,109.59,5,104.11,CUST-2831
+ORD-10570,2024-07-05,Women's Kurti,Apparel,East,Bhubaneswar,1,36.47,5,34.65,CUST-4773
+ORD-10196,2024-07-05,Hair Growth Serum,Beauty,Central,Indore,1,58.63,0,58.63,CUST-2240
+ORD-10715,2024-07-05,Wireless Earbuds Pro,Electronics,East,Patna,3,108.63,5,309.6,CUST-3696
+ORD-10429,2024-07-06,Wireless Earbuds Pro,Electronics,North,Jaipur,1,120.99,0,120.99,CUST-4933
+ORD-10496,2024-07-06,Running Shoes X7,Sports,East,Guwahati,1,107.05,0,107.05,CUST-1973
+ORD-11100,2024-07-06,Cotton Bed Sheet Set,Home & Garden,South,Bangalore,4,83.5,5,317.3,CUST-2811
+ORD-10565,2024-07-06,Kitchen Knife Set,Home & Garden,North,Delhi,2,112.15,5,213.08,CUST-4786
+ORD-11056,2024-07-06,Running Shoes X7,Sports,North,Jaipur,3,104.58,15,266.68,CUST-4701
+ORD-10966,2024-07-07,Wireless Earbuds Pro,Electronics,East,Bhubaneswar,5,107.42,10,483.39,CUST-1017
+ORD-11069,2024-07-07,Sports Socks 6-Pack,Apparel,West,Ahmedabad,2,20.32,0,40.64,CUST-3759
+ORD-10331,2024-07-07,Kitchen Knife Set,Home & Garden,South,Hyderabad,1,117.37,0,117.37,CUST-4755
+ORD-10661,2024-07-07,Kitchen Knife Set,Home & Garden,West,Pune,2,120.13,0,240.26,CUST-1830
+ORD-10064,2024-07-07,Scented Candle Pack,Home & Garden,West,Ahmedabad,1,28.69,0,28.69,CUST-2938
+ORD-10995,2024-07-08,Moisturizer SPF50,Beauty,Central,Raipur,3,38.53,15,98.25,CUST-3939
+ORD-10294,2024-07-08,Wireless Earbuds Pro,Electronics,West,Ahmedabad,2,118.04,0,236.08,CUST-4506
+ORD-10079,2024-07-08,Hair Growth Serum,Beauty,East,Guwahati,2,66.41,15,112.9,CUST-3548
+ORD-10269,2024-07-08,Women's Kurti,Apparel,Central,Bhopal,1,35.31,0,35.31,CUST-1185
+ORD-10735,2024-07-08,Cotton Bed Sheet Set,Home & Garden,North,Delhi,4,79.71,10,286.96,CUST-2778
+ORD-10546,2024-07-08,USB-C Hub,Electronics,South,Kochi,1,49.46,10,44.51,CUST-4276
+ORD-10658,2024-07-09,Hair Growth Serum,Beauty,South,Hyderabad,2,58.04,10,104.47,CUST-2016
+ORD-10139,2024-07-09,Yoga Mat Premium,Sports,North,Jaipur,2,42.25,15,71.82,CUST-1586
+ORD-10838,2024-07-09,Lip Gloss Set,Beauty,North,Jaipur,2,25.5,10,45.9,CUST-1969
+ORD-10608,2024-07-09,Hair Growth Serum,Beauty,Central,Bhopal,1,60.42,0,60.42,CUST-4030
+ORD-10626,2024-07-10,Kitchen Knife Set,Home & Garden,North,Chandigarh,2,111.75,0,223.5,CUST-1523
+ORD-10024,2024-07-10,Men's Slim Fit Shirt,Apparel,Central,Raipur,5,47.11,10,212.0,CUST-3825
+ORD-10224,2024-07-10,Wireless Earbuds Pro,Electronics,East,Bhubaneswar,2,109.58,0,219.16,CUST-2445
+ORD-10161,2024-07-10,Denim Jeans,Apparel,North,Chandigarh,2,66.13,0,132.26,CUST-4171
+ORD-10244,2024-07-11,Face Serum Bundle,Beauty,West,Pune,5,66.9,15,284.32,CUST-3011
+ORD-10444,2024-07-11,Plant Pot Ceramic,Home & Garden,South,Hyderabad,3,21.18,10,57.19,CUST-2246
+ORD-11129,2024-07-11,Moisturizer SPF50,Beauty,Central,Bhopal,1,40.57,0,40.57,CUST-3921
+ORD-10623,2024-07-11,Kitchen Knife Set,Home & Garden,Central,Nagpur,2,106.82,0,213.64,CUST-1315
+ORD-10393,2024-07-11,Smart Watch X3,Electronics,East,Patna,2,178.93,20,286.29,CUST-2198
+ORD-10871,2024-07-12,Water Bottle Insulated,Sports,North,Jaipur,1,31.66,20,25.33,CUST-2365
+ORD-10517,2024-07-12,Water Bottle Insulated,Sports,West,Surat,4,32.35,0,129.4,CUST-4462
+ORD-10466,2024-07-12,Denim Jeans,Apparel,North,Lucknow,1,67.77,5,64.38,CUST-2789
+ORD-10001,2024-07-12,USB-C Hub,Electronics,North,Lucknow,1,47.47,0,47.47,CUST-4033
+ORD-10349,2024-07-12,Cotton Bed Sheet Set,Home & Garden,North,Lucknow,3,84.67,0,254.01,CUST-1631
+ORD-10443,2024-07-12,Yoga Mat Premium,Sports,South,Hyderabad,1,44.33,15,37.68,CUST-1850
+ORD-10449,2024-07-12,Bluetooth Speaker,Electronics,East,Patna,4,70.44,20,225.41,CUST-1809
+ORD-10283,2024-07-12,Cotton Bed Sheet Set,Home & Garden,West,Pune,1,79.09,5,75.14,CUST-2418
+ORD-10740,2024-07-13,Hair Growth Serum,Beauty,North,Delhi,2,60.59,0,121.18,CUST-2779
+ORD-10640,2024-07-13,Lip Gloss Set,Beauty,North,Jaipur,2,24.19,10,43.54,CUST-2734
+ORD-10910,2024-07-13,Cotton Bed Sheet Set,Home & Garden,North,Lucknow,2,84.55,0,169.1,CUST-3569
+ORD-10522,2024-07-14,Sports Socks 6-Pack,Apparel,North,Chandigarh,2,19.99,0,39.98,CUST-2222
+ORD-11077,2024-07-14,Kitchen Knife Set,Home & Garden,North,Delhi,2,111.96,0,223.92,CUST-1260
+ORD-10747,2024-07-14,Moisturizer SPF50,Beauty,North,Delhi,1,37.61,0,37.61,CUST-4031
+ORD-10956,2024-07-14,USB-C Hub,Electronics,North,Chandigarh,3,52.76,5,150.37,CUST-3824
+ORD-10252,2024-07-15,Smart Watch X3,Electronics,West,Pune,1,178.74,15,151.93,CUST-1923
+ORD-10366,2024-07-15,Men's Slim Fit Shirt,Apparel,Central,Raipur,2,46.13,0,92.26,CUST-4667
+ORD-10178,2024-07-15,Sports Socks 6-Pack,Apparel,East,Kolkata,2,19.36,5,36.78,CUST-1118
+ORD-10361,2024-07-15,Water Bottle Insulated,Sports,South,Hyderabad,3,30.94,0,92.82,CUST-3309
+ORD-10061,2024-07-16,USB-C Hub,Electronics,West,Ahmedabad,2,51.72,0,103.44,CUST-3855
+ORD-10407,2024-07-16,Wireless Earbuds Pro,Electronics,North,Lucknow,3,122.22,0,366.66,CUST-1541
+ORD-10567,2024-07-16,Cotton Bed Sheet Set,Home & Garden,East,Patna,2,80.36,20,128.58,CUST-4751
+ORD-10964,2024-07-16,Lip Gloss Set,Beauty,North,Chandigarh,3,26.96,15,68.75,CUST-2424
+ORD-10228,2024-07-17,USB-C Hub,Electronics,West,Ahmedabad,1,49.19,0,49.19,CUST-3632
+ORD-10737,2024-07-17,Wireless Earbuds Pro,Electronics,East,Guwahati,1,113.81,0,113.81,CUST-3313
+ORD-11107,2024-07-17,Denim Jeans,Apparel,West,Pune,1,60.81,10,54.73,CUST-3928
+ORD-10824,2024-07-18,Denim Jeans,Apparel,West,Pune,1,64.69,5,61.46,CUST-3915
+ORD-10573,2024-07-18,Scented Candle Pack,Home & Garden,West,Mumbai,1,27.32,5,25.95,CUST-1818
+ORD-10678,2024-07-18,Kitchen Knife Set,Home & Garden,West,Surat,4,111.21,0,444.84,CUST-3587
+ORD-10818,2024-07-18,Water Bottle Insulated,Sports,North,Lucknow,4,30.94,5,117.57,CUST-3724
+ORD-10774,2024-07-18,Plant Pot Ceramic,Home & Garden,North,Delhi,1,22.97,10,20.67,CUST-3238
+ORD-10345,2024-07-18,Cotton Bed Sheet Set,Home & Garden,West,Ahmedabad,1,85.02,10,76.52,CUST-3823
+ORD-10894,2024-07-18,Hair Growth Serum,Beauty,East,Guwahati,1,65.4,15,55.59,CUST-1720
+ORD-10556,2024-07-19,Denim Jeans,Apparel,South,Kochi,1,59.14,0,59.14,CUST-3676
+ORD-10788,2024-07-19,Women's Kurti,Apparel,North,Jaipur,1,36.36,0,36.36,CUST-3158
+ORD-10865,2024-07-19,Face Serum Bundle,Beauty,Central,Indore,1,64.5,20,51.6,CUST-1821
+ORD-11058,2024-07-19,Cotton Bed Sheet Set,Home & Garden,East,Guwahati,1,80.86,0,80.86,CUST-1763
+ORD-10914,2024-07-21,Smart Watch X3,Electronics,South,Bangalore,2,195.15,5,370.78,CUST-4168
+ORD-11128,2024-07-21,USB-C Hub,Electronics,Central,Bhopal,1,47.82,10,43.04,CUST-1631
+ORD-10107,2024-07-21,Sports Socks 6-Pack,Apparel,North,Delhi,4,18.0,0,72.0,CUST-3705
+ORD-10714,2024-07-21,Women's Kurti,Apparel,South,Chennai,3,35.3,5,100.6,CUST-4616
+ORD-10874,2024-07-21,Protein Powder 2kg,Sports,South,Kochi,4,57.86,0,231.44,CUST-1347
+ORD-10317,2024-07-21,Smart Watch X3,Electronics,East,Bhubaneswar,2,186.76,0,373.52,CUST-4982
+ORD-10675,2024-07-21,USB-C Hub,Electronics,South,Hyderabad,1,49.25,5,46.79,CUST-4317
+ORD-10846,2024-07-22,Sports Socks 6-Pack,Apparel,North,Jaipur,1,18.9,10,17.01,CUST-2138
+ORD-10527,2024-07-22,Kitchen Knife Set,Home & Garden,South,Chennai,2,117.55,15,199.83,CUST-4653
+ORD-10392,2024-07-22,Sports Socks 6-Pack,Apparel,East,Bhubaneswar,2,19.75,10,35.55,CUST-4299
+ORD-10836,2024-07-23,Kitchen Knife Set,Home & Garden,East,Bhubaneswar,1,115.95,0,115.95,CUST-2867
+ORD-10955,2024-07-23,Running Shoes X7,Sports,East,Patna,3,99.35,15,253.34,CUST-1667
+ORD-10512,2024-07-23,Lip Gloss Set,Beauty,East,Patna,1,23.6,0,23.6,CUST-2132
+ORD-11083,2024-07-23,Kitchen Knife Set,Home & Garden,North,Chandigarh,1,113.23,10,101.91,CUST-4862
+ORD-11064,2024-07-23,USB-C Hub,Electronics,West,Surat,1,47.82,0,47.82,CUST-1341
+ORD-10329,2024-07-23,Denim Jeans,Apparel,West,Ahmedabad,1,61.26,0,61.26,CUST-4413
+ORD-10131,2024-07-23,Cotton Bed Sheet Set,Home & Garden,South,Bangalore,1,75.81,0,75.81,CUST-3417
+ORD-10805,2024-07-24,Bluetooth Speaker,Electronics,South,Chennai,3,80.47,0,241.41,CUST-2393
+ORD-10905,2024-07-24,Wireless Earbuds Pro,Electronics,South,Chennai,1,112.84,10,101.56,CUST-1137
+ORD-10453,2024-07-24,Smart Watch X3,Electronics,East,Bhubaneswar,2,188.93,10,340.07,CUST-2962
+ORD-11065,2024-07-24,Scented Candle Pack,Home & Garden,Central,Indore,1,30.0,10,27.0,CUST-2842
+ORD-10692,2024-07-25,Kitchen Knife Set,Home & Garden,Central,Raipur,1,118.19,10,106.37,CUST-3445
+ORD-10925,2024-07-25,Kitchen Knife Set,Home & Garden,East,Guwahati,1,114.59,10,103.13,CUST-2255
+ORD-10098,2024-07-25,Women's Kurti,Apparel,South,Kochi,1,33.86,0,33.86,CUST-1788
+ORD-10126,2024-07-25,Running Shoes X7,Sports,South,Bangalore,3,97.16,10,262.33,CUST-2699
+ORD-10247,2024-07-25,Yoga Mat Premium,Sports,West,Pune,1,41.97,0,41.97,CUST-4237
+ORD-11076,2024-07-25,Smart Watch X3,Electronics,East,Guwahati,2,195.75,15,332.78,CUST-4707
+ORD-10655,2024-07-26,Face Serum Bundle,Beauty,Central,Indore,2,74.44,5,141.44,CUST-4153
+ORD-10019,2024-07-26,Face Serum Bundle,Beauty,Central,Bhopal,2,64.91,5,123.33,CUST-4447
+ORD-10398,2024-07-26,Lip Gloss Set,Beauty,South,Kochi,1,23.18,10,20.86,CUST-4001
+ORD-10344,2024-07-27,Denim Jeans,Apparel,North,Jaipur,4,60.96,5,231.65,CUST-3321
+ORD-10988,2024-07-27,Hair Growth Serum,Beauty,South,Kochi,1,61.54,0,61.54,CUST-3708
+ORD-10916,2024-07-27,Denim Jeans,Apparel,Central,Bhopal,3,65.61,0,196.83,CUST-4677
+ORD-10311,2024-07-28,Women's Kurti,Apparel,South,Bangalore,1,34.39,0,34.39,CUST-4839
+ORD-10739,2024-07-28,Plant Pot Ceramic,Home & Garden,West,Mumbai,1,21.9,0,21.9,CUST-1541
+ORD-10568,2024-07-28,Water Bottle Insulated,Sports,South,Hyderabad,5,31.25,0,156.25,CUST-2690
+ORD-10040,2024-07-28,Denim Jeans,Apparel,East,Patna,4,60.0,5,228.0,CUST-1977
+ORD-10864,2024-07-28,Hair Growth Serum,Beauty,South,Chennai,1,58.57,0,58.57,CUST-1246
+ORD-10427,2024-07-29,Bluetooth Speaker,Electronics,East,Patna,1,79.92,0,79.92,CUST-1644
+ORD-11000,2024-07-30,Protein Powder 2kg,Sports,East,Guwahati,1,57.93,10,52.14,CUST-4492
+ORD-10416,2024-07-30,Bluetooth Speaker,Electronics,East,Kolkata,5,80.82,0,404.1,CUST-4525
+ORD-10636,2024-07-30,Scented Candle Pack,Home & Garden,North,Jaipur,3,28.41,5,80.97,CUST-4036
+ORD-10830,2024-07-31,Scented Candle Pack,Home & Garden,West,Ahmedabad,5,29.35,5,139.41,CUST-3090
+ORD-10862,2024-07-31,Yoga Mat Premium,Sports,Central,Bhopal,1,43.85,15,37.27,CUST-3616
+ORD-10832,2024-07-31,Women's Kurti,Apparel,West,Ahmedabad,1,34.03,0,34.03,CUST-2768
+ORD-10539,2024-07-31,Men's Slim Fit Shirt,Apparel,Central,Indore,2,42.64,0,85.28,CUST-3033
+ORD-10809,2024-07-31,Hair Growth Serum,Beauty,South,Chennai,1,65.66,5,62.38,CUST-1092
+ORD-10491,2024-08-01,Running Shoes X7,Sports,West,Ahmedabad,1,95.33,10,85.8,CUST-1356
+ORD-10483,2024-08-01,USB-C Hub,Electronics,South,Kochi,1,48.89,0,48.89,CUST-3629
+ORD-10363,2024-08-01,Protein Powder 2kg,Sports,South,Hyderabad,3,48.17,10,130.06,CUST-4256
+ORD-10025,2024-08-01,Protein Powder 2kg,Sports,West,Surat,5,52.98,0,264.9,CUST-3119
+ORD-10606,2024-08-02,Hair Growth Serum,Beauty,South,Bangalore,1,58.59,15,49.8,CUST-2301
+ORD-10789,2024-08-02,Scented Candle Pack,Home & Garden,East,Bhubaneswar,2,24.79,5,47.1,CUST-3576
+ORD-10581,2024-08-02,Men's Slim Fit Shirt,Apparel,North,Delhi,1,40.6,0,40.6,CUST-3392
+ORD-10627,2024-08-02,Denim Jeans,Apparel,East,Bhubaneswar,2,53.25,5,101.18,CUST-1229
+ORD-10287,2024-08-03,Wireless Earbuds Pro,Electronics,Central,Bhopal,1,110.69,10,99.62,CUST-2955
+ORD-10741,2024-08-03,Running Shoes X7,Sports,West,Surat,2,91.81,5,174.44,CUST-1803
+ORD-10495,2024-08-03,Scented Candle Pack,Home & Garden,South,Kochi,2,26.32,0,52.64,CUST-2650
+ORD-10526,2024-08-04,Yoga Mat Premium,Sports,East,Kolkata,1,39.81,0,39.81,CUST-2757
+ORD-10458,2024-08-04,Denim Jeans,Apparel,Central,Bhopal,1,58.93,0,58.93,CUST-4343
+ORD-11086,2024-08-04,Hair Growth Serum,Beauty,South,Bangalore,1,54.95,0,54.95,CUST-2393
+ORD-10713,2024-08-05,Plant Pot Ceramic,Home & Garden,South,Bangalore,1,19.55,0,19.55,CUST-2078
+ORD-10342,2024-08-05,Smart Watch X3,Electronics,North,Jaipur,1,184.19,5,174.98,CUST-2148
+ORD-10339,2024-08-05,Water Bottle Insulated,Sports,South,Chennai,2,30.39,10,54.7,CUST-1382
+ORD-10858,2024-08-05,Women's Kurti,Apparel,North,Delhi,3,29.68,0,89.04,CUST-1425
+ORD-10090,2024-08-05,Scented Candle Pack,Home & Garden,West,Mumbai,1,25.86,10,23.27,CUST-2883
+ORD-10596,2024-08-05,Cotton Bed Sheet Set,Home & Garden,West,Mumbai,2,76.15,10,137.07,CUST-3398
+ORD-11026,2024-08-05,Moisturizer SPF50,Beauty,North,Jaipur,1,33.9,0,33.9,CUST-4418
+ORD-10970,2024-08-06,Lip Gloss Set,Beauty,West,Mumbai,1,22.97,0,22.97,CUST-2871
+ORD-11059,2024-08-06,Scented Candle Pack,Home & Garden,East,Kolkata,1,25.77,0,25.77,CUST-1918
+ORD-11139,2024-08-07,Men's Slim Fit Shirt,Apparel,South,Bangalore,2,40.64,0,81.28,CUST-2619
+ORD-10700,2024-08-07,Kitchen Knife Set,Home & Garden,Central,Raipur,2,95.73,0,191.46,CUST-4074
+ORD-10624,2024-08-08,Men's Slim Fit Shirt,Apparel,East,Bhubaneswar,1,38.03,5,36.13,CUST-4346
+ORD-10922,2024-08-08,Men's Slim Fit Shirt,Apparel,Central,Nagpur,1,43.26,0,43.26,CUST-1540
+ORD-10341,2024-08-09,Scented Candle Pack,Home & Garden,East,Patna,2,27.95,0,55.9,CUST-3163
+ORD-10583,2024-08-09,Sports Socks 6-Pack,Apparel,North,Lucknow,1,17.44,0,17.44,CUST-4211
+ORD-10579,2024-08-09,Water Bottle Insulated,Sports,Central,Indore,3,28.95,5,82.51,CUST-4179
+ORD-10234,2024-08-09,Cotton Bed Sheet Set,Home & Garden,South,Bangalore,1,74.71,15,63.5,CUST-3126
+ORD-10154,2024-08-09,Plant Pot Ceramic,Home & Garden,Central,Indore,2,19.42,0,38.84,CUST-1152
+ORD-11010,2024-08-09,Men's Slim Fit Shirt,Apparel,South,Chennai,1,37.81,10,34.03,CUST-2348
+ORD-10456,2024-08-09,Kitchen Knife Set,Home & Garden,South,Hyderabad,1,98.19,0,98.19,CUST-1897
+ORD-10424,2024-08-10,Wireless Earbuds Pro,Electronics,West,Mumbai,1,110.99,0,110.99,CUST-4207
+ORD-10979,2024-08-10,Cotton Bed Sheet Set,Home & Garden,East,Patna,1,76.2,0,76.2,CUST-1313
+ORD-10986,2024-08-10,Cotton Bed Sheet Set,Home & Garden,East,Patna,3,72.16,0,216.48,CUST-3418
+ORD-10042,2024-08-10,Plant Pot Ceramic,Home & Garden,East,Kolkata,1,19.74,0,19.74,CUST-4822
+ORD-10143,2024-08-10,USB-C Hub,Electronics,North,Lucknow,2,49.61,0,99.22,CUST-4399
+ORD-10096,2024-08-10,Water Bottle Insulated,Sports,West,Surat,1,26.52,0,26.52,CUST-2656
+ORD-11132,2024-08-10,Men's Slim Fit Shirt,Apparel,South,Chennai,1,39.07,5,37.12,CUST-1268
+ORD-11138,2024-08-10,Face Serum Bundle,Beauty,West,Surat,5,66.7,0,333.5,CUST-4443
+ORD-10650,2024-08-11,Yoga Mat Premium,Sports,West,Ahmedabad,1,37.02,0,37.02,CUST-2130
+ORD-10276,2024-08-11,Cotton Bed Sheet Set,Home & Garden,North,Chandigarh,1,80.1,0,80.1,CUST-1077
+ORD-10835,2024-08-11,Running Shoes X7,Sports,South,Bangalore,1,85.69,0,85.69,CUST-3954
+ORD-10148,2024-08-12,Scented Candle Pack,Home & Garden,North,Chandigarh,3,28.03,0,84.09,CUST-3055
+ORD-10849,2024-08-12,Water Bottle Insulated,Sports,East,Kolkata,1,26.83,0,26.83,CUST-4825
+ORD-10609,2024-08-12,Scented Candle Pack,Home & Garden,South,Hyderabad,1,27.42,10,24.68,CUST-2895
+ORD-10232,2024-08-12,Smart Watch X3,Electronics,West,Pune,1,182.48,0,182.48,CUST-3685
+ORD-10793,2024-08-12,Sports Socks 6-Pack,Apparel,North,Lucknow,5,15.86,0,79.3,CUST-3561
+ORD-10744,2024-08-12,Wireless Earbuds Pro,Electronics,West,Pune,5,105.41,20,421.64,CUST-2811
+ORD-10403,2024-08-12,Wireless Earbuds Pro,Electronics,Central,Raipur,1,106.61,0,106.61,CUST-3662
+ORD-10351,2024-08-12,Moisturizer SPF50,Beauty,South,Hyderabad,1,32.21,0,32.21,CUST-3281
+ORD-10104,2024-08-13,Cotton Bed Sheet Set,Home & Garden,East,Kolkata,1,78.46,15,66.69,CUST-1348
+ORD-10130,2024-08-13,Water Bottle Insulated,Sports,East,Bhubaneswar,3,28.33,0,84.99,CUST-2937
+ORD-11168,2024-08-13,Scented Candle Pack,Home & Garden,East,Guwahati,1,24.91,0,24.91,CUST-1522
+ORD-10693,2024-08-13,Water Bottle Insulated,Sports,West,Ahmedabad,1,30.5,0,30.5,CUST-2023
+ORD-10173,2024-08-14,Kitchen Knife Set,Home & Garden,North,Delhi,1,96.81,5,91.97,CUST-4325
+ORD-11094,2024-08-14,Water Bottle Insulated,Sports,North,Jaipur,3,27.07,0,81.21,CUST-4760
+ORD-10028,2024-08-14,Men's Slim Fit Shirt,Apparel,North,Jaipur,1,37.87,15,32.19,CUST-3338
+ORD-10633,2024-08-14,Men's Slim Fit Shirt,Apparel,West,Pune,2,38.16,15,64.87,CUST-3456
+ORD-10571,2024-08-14,Running Shoes X7,Sports,Central,Bhopal,2,94.85,0,189.7,CUST-1472
+ORD-10275,2024-08-14,Water Bottle Insulated,Sports,West,Surat,1,29.33,5,27.86,CUST-4445
+ORD-10957,2024-08-15,Men's Slim Fit Shirt,Apparel,West,Mumbai,1,42.92,0,42.92,CUST-1537
+ORD-10264,2024-08-15,Cotton Bed Sheet Set,Home & Garden,East,Bhubaneswar,1,72.98,0,72.98,CUST-3027
+ORD-10307,2024-08-15,Kitchen Knife Set,Home & Garden,North,Jaipur,1,97.45,5,92.58,CUST-3987
+ORD-10551,2024-08-15,Denim Jeans,Apparel,West,Pune,5,59.05,0,295.25,CUST-3142
+ORD-10137,2024-08-15,Plant Pot Ceramic,Home & Garden,North,Lucknow,4,19.19,10,69.08,CUST-2201
+ORD-10048,2024-08-15,Yoga Mat Premium,Sports,West,Surat,2,37.74,15,64.16,CUST-3830
+ORD-10816,2024-08-15,Women's Kurti,Apparel,North,Jaipur,2,30.09,10,54.16,CUST-3861
+ORD-10734,2024-08-16,Denim Jeans,Apparel,West,Mumbai,2,55.65,5,105.74,CUST-3360
+ORD-10296,2024-08-16,Kitchen Knife Set,Home & Garden,South,Bangalore,1,101.56,0,101.56,CUST-2093
+ORD-10674,2024-08-16,Smart Watch X3,Electronics,South,Bangalore,1,181.15,0,181.15,CUST-3579
+ORD-10480,2024-08-16,Moisturizer SPF50,Beauty,South,Chennai,1,34.88,10,31.39,CUST-1629
+ORD-10018,2024-08-16,Face Serum Bundle,Beauty,West,Ahmedabad,1,62.58,0,62.58,CUST-4906
+ORD-10097,2024-08-16,Water Bottle Insulated,Sports,South,Hyderabad,1,28.88,0,28.88,CUST-4055
+ORD-10863,2024-08-16,Plant Pot Ceramic,Home & Garden,Central,Indore,3,21.32,5,60.76,CUST-4154
+ORD-10549,2024-08-16,Lip Gloss Set,Beauty,East,Bhubaneswar,1,22.94,10,20.65,CUST-2805
+ORD-10475,2024-08-17,Denim Jeans,Apparel,East,Bhubaneswar,1,53.57,10,48.21,CUST-2207
+ORD-11052,2024-08-17,Sports Socks 6-Pack,Apparel,Central,Indore,4,18.62,15,63.31,CUST-4264
+ORD-10934,2024-08-17,Running Shoes X7,Sports,West,Surat,1,86.28,0,86.28,CUST-1164
+ORD-10189,2024-08-18,Denim Jeans,Apparel,South,Kochi,2,56.73,0,113.46,CUST-1085
+ORD-10701,2024-08-18,Running Shoes X7,Sports,North,Jaipur,1,91.55,0,91.55,CUST-4446
+ORD-10637,2024-08-18,Denim Jeans,Apparel,North,Chandigarh,1,59.93,15,50.94,CUST-1343
+ORD-10634,2024-08-18,Smart Watch X3,Electronics,Central,Nagpur,1,176.89,15,150.36,CUST-3208
+ORD-10758,2024-08-18,Water Bottle Insulated,Sports,South,Bangalore,1,27.88,5,26.49,CUST-2839
+ORD-10302,2024-08-18,Denim Jeans,Apparel,North,Chandigarh,2,54.27,0,108.54,CUST-3131
+ORD-10652,2024-08-19,Bluetooth Speaker,Electronics,Central,Indore,2,69.64,5,132.32,CUST-2423
+ORD-10164,2024-08-19,Water Bottle Insulated,Sports,East,Kolkata,1,26.68,5,25.35,CUST-3154
+ORD-10825,2024-08-19,Denim Jeans,Apparel,West,Mumbai,2,57.15,5,108.58,CUST-4367
+ORD-11114,2024-08-19,Women's Kurti,Apparel,South,Chennai,2,31.72,0,63.44,CUST-3341
+ORD-10502,2024-08-19,Men's Slim Fit Shirt,Apparel,Central,Nagpur,1,42.65,0,42.65,CUST-1236
+ORD-10120,2024-08-20,Men's Slim Fit Shirt,Apparel,West,Mumbai,2,40.51,0,81.02,CUST-1768
+ORD-11180,2024-08-20,USB-C Hub,Electronics,South,Bangalore,1,44.08,10,39.67,CUST-3707
+ORD-10928,2024-08-20,Moisturizer SPF50,Beauty,North,Chandigarh,3,35.55,5,101.32,CUST-1628
+ORD-10303,2024-08-20,Plant Pot Ceramic,Home & Garden,North,Chandigarh,2,20.65,10,37.17,CUST-2824
+ORD-11041,2024-08-20,Smart Watch X3,Electronics,Central,Raipur,3,181.73,5,517.93,CUST-4793
+ORD-10288,2024-08-20,Protein Powder 2kg,Sports,West,Ahmedabad,1,52.95,15,45.01,CUST-1366
+ORD-11002,2024-08-20,Moisturizer SPF50,Beauty,West,Surat,1,36.31,0,36.31,CUST-1833
+ORD-10782,2024-08-20,Wireless Earbuds Pro,Electronics,East,Guwahati,1,104.96,0,104.96,CUST-2679
+ORD-11176,2024-08-20,Wireless Earbuds Pro,Electronics,South,Chennai,1,104.39,0,104.39,CUST-2803
+ORD-10066,2024-08-20,Water Bottle Insulated,Sports,West,Pune,3,27.12,0,81.36,CUST-2946
+ORD-10049,2024-08-21,Running Shoes X7,Sports,East,Patna,2,86.81,0,173.62,CUST-2262
+ORD-10748,2024-08-21,Women's Kurti,Apparel,North,Lucknow,2,32.82,20,52.51,CUST-3847
+ORD-10364,2024-08-21,Scented Candle Pack,Home & Garden,West,Pune,2,25.35,5,48.16,CUST-3929
+ORD-10426,2024-08-22,Wireless Earbuds Pro,Electronics,South,Kochi,1,96.27,5,91.46,CUST-3361
+ORD-10211,2024-08-22,Sports Socks 6-Pack,Apparel,West,Pune,2,15.98,0,31.96,CUST-3947
+ORD-10321,2024-08-22,Face Serum Bundle,Beauty,North,Delhi,4,66.75,0,267.0,CUST-3967
+ORD-11126,2024-08-22,Denim Jeans,Apparel,South,Hyderabad,1,53.3,10,47.97,CUST-1095
+ORD-10915,2024-08-22,Protein Powder 2kg,Sports,North,Lucknow,1,48.54,0,48.54,CUST-4846
+ORD-10553,2024-08-22,Women's Kurti,Apparel,Central,Nagpur,1,34.43,0,34.43,CUST-2922
+ORD-10686,2024-08-23,Moisturizer SPF50,Beauty,South,Bangalore,1,36.36,0,36.36,CUST-3717
+ORD-10256,2024-08-23,Bluetooth Speaker,Electronics,North,Lucknow,2,71.94,0,143.88,CUST-3617
+ORD-10188,2024-08-23,Cotton Bed Sheet Set,Home & Garden,Central,Nagpur,1,74.26,0,74.26,CUST-2282
+ORD-10327,2024-08-23,USB-C Hub,Electronics,West,Surat,3,44.67,0,134.01,CUST-2281
+ORD-10534,2024-08-23,Face Serum Bundle,Beauty,West,Mumbai,2,58.66,0,117.32,CUST-4424
+ORD-10942,2024-08-23,Bluetooth Speaker,Electronics,North,Lucknow,1,73.05,20,58.44,CUST-1270
+ORD-10478,2024-08-23,Wireless Earbuds Pro,Electronics,South,Bangalore,2,102.4,0,204.8,CUST-2356
+ORD-10866,2024-08-24,Sports Socks 6-Pack,Apparel,South,Kochi,1,17.35,0,17.35,CUST-3514
+ORD-10554,2024-08-24,Kitchen Knife Set,Home & Garden,Central,Nagpur,3,100.52,0,301.56,CUST-2139
+ORD-10094,2024-08-24,Hair Growth Serum,Beauty,North,Chandigarh,1,55.27,0,55.27,CUST-3441
+ORD-10452,2024-08-24,Scented Candle Pack,Home & Garden,North,Chandigarh,4,25.49,0,101.96,CUST-1608
+ORD-10969,2024-08-25,USB-C Hub,Electronics,West,Ahmedabad,1,43.12,0,43.12,CUST-4122
+ORD-11144,2024-08-25,Scented Candle Pack,Home & Garden,East,Guwahati,3,26.6,10,71.82,CUST-3658
+ORD-10798,2024-08-25,Kitchen Knife Set,Home & Garden,Central,Nagpur,2,103.18,5,196.04,CUST-4653
+ORD-10859,2024-08-25,Plant Pot Ceramic,Home & Garden,South,Hyderabad,1,19.15,5,18.19,CUST-1232
+ORD-10259,2024-08-26,Protein Powder 2kg,Sports,South,Bangalore,1,53.55,5,50.87,CUST-4525
+ORD-11018,2024-08-26,Water Bottle Insulated,Sports,South,Bangalore,4,29.34,10,105.62,CUST-4140
+ORD-10222,2024-08-26,Women's Kurti,Apparel,Central,Raipur,1,31.1,0,31.1,CUST-1195
+ORD-10766,2024-08-26,Kitchen Knife Set,Home & Garden,North,Chandigarh,1,101.97,15,86.67,CUST-4790
+ORD-10687,2024-08-26,Lip Gloss Set,Beauty,Central,Indore,3,22.87,10,61.75,CUST-4829
+ORD-10660,2024-08-26,Protein Powder 2kg,Sports,Central,Indore,1,53.78,15,45.71,CUST-1778
+ORD-10360,2024-08-27,Cotton Bed Sheet Set,Home & Garden,Central,Indore,2,76.33,15,129.76,CUST-4202
+ORD-10725,2024-08-27,Yoga Mat Premium,Sports,West,Surat,2,41.25,0,82.5,CUST-3457
+ORD-10414,2024-08-27,Wireless Earbuds Pro,Electronics,West,Ahmedabad,1,105.26,0,105.26,CUST-2604
+ORD-10803,2024-08-27,Hair Growth Serum,Beauty,West,Ahmedabad,1,57.46,0,57.46,CUST-2851
+ORD-10839,2024-08-28,Men's Slim Fit Shirt,Apparel,South,Hyderabad,1,37.26,0,37.26,CUST-2509
+ORD-11116,2024-08-28,Kitchen Knife Set,Home & Garden,North,Chandigarh,1,104.97,0,104.97,CUST-4662
+ORD-10285,2024-08-28,Face Serum Bundle,Beauty,North,Chandigarh,1,64.96,0,64.96,CUST-3613
+ORD-10233,2024-08-28,Hair Growth Serum,Beauty,South,Hyderabad,1,56.57,0,56.57,CUST-4917
+ORD-10940,2024-08-28,Moisturizer SPF50,Beauty,Central,Nagpur,1,36.63,5,34.8,CUST-2702
+ORD-10698,2024-08-28,Wireless Earbuds Pro,Electronics,North,Delhi,1,97.28,0,97.28,CUST-1033
+ORD-10464,2024-08-29,Yoga Mat Premium,Sports,Central,Indore,1,37.97,5,36.07,CUST-1580
+ORD-10904,2024-08-29,Water Bottle Insulated,Sports,South,Bangalore,4,29.16,0,116.64,CUST-3349
+ORD-10358,2024-08-29,Sports Socks 6-Pack,Apparel,South,Hyderabad,1,17.05,10,15.34,CUST-3666
+ORD-10485,2024-08-29,Plant Pot Ceramic,Home & Garden,South,Bangalore,3,20.9,0,62.7,CUST-3852
+ORD-11192,2024-08-29,Kitchen Knife Set,Home & Garden,South,Kochi,1,102.52,0,102.52,CUST-1310
+ORD-10787,2024-08-29,Bluetooth Speaker,Electronics,West,Ahmedabad,1,67.65,0,67.65,CUST-2750
+ORD-10497,2024-08-29,Smart Watch X3,Electronics,West,Ahmedabad,4,159.25,10,573.3,CUST-2241
+ORD-10792,2024-08-30,Running Shoes X7,Sports,East,Guwahati,2,93.93,0,187.86,CUST-1736
+ORD-10566,2024-08-30,Men's Slim Fit Shirt,Apparel,West,Pune,2,38.14,10,68.65,CUST-1424
+ORD-10653,2024-08-30,Face Serum Bundle,Beauty,North,Chandigarh,1,62.27,0,62.27,CUST-1716
+ORD-10170,2024-08-30,Sports Socks 6-Pack,Apparel,South,Chennai,3,17.65,10,47.66,CUST-3952
+ORD-10911,2024-08-30,Bluetooth Speaker,Electronics,South,Hyderabad,2,66.74,10,120.13,CUST-3859
+ORD-10290,2024-08-30,Smart Watch X3,Electronics,Central,Raipur,3,163.83,5,466.92,CUST-4572
+ORD-10994,2024-08-30,Kitchen Knife Set,Home & Garden,East,Kolkata,3,104.08,0,312.24,CUST-1194
+ORD-11140,2024-08-31,USB-C Hub,Electronics,West,Ahmedabad,3,43.86,0,131.58,CUST-4285
+ORD-10029,2024-08-31,Denim Jeans,Apparel,East,Guwahati,3,54.64,0,163.92,CUST-2765
+ORD-10647,2024-08-31,Smart Watch X3,Electronics,West,Surat,2,173.07,5,328.83,CUST-3447
+ORD-10817,2024-08-31,Plant Pot Ceramic,Home & Garden,North,Lucknow,2,21.38,0,42.76,CUST-1949
+ORD-10850,2024-08-31,Running Shoes X7,Sports,West,Surat,3,88.13,0,264.39,CUST-3611
+ORD-10521,2024-08-31,Moisturizer SPF50,Beauty,South,Chennai,1,36.51,5,34.68,CUST-4867
+ORD-11115,2024-08-31,Moisturizer SPF50,Beauty,North,Chandigarh,1,33.41,0,33.41,CUST-2204
+ORD-10977,2024-08-31,Men's Slim Fit Shirt,Apparel,South,Kochi,1,38.63,0,38.63,CUST-3573
+ORD-10712,2024-08-31,Moisturizer SPF50,Beauty,East,Guwahati,1,32.76,0,32.76,CUST-3999
+ORD-10950,2024-09-01,USB-C Hub,Electronics,South,Chennai,3,37.83,0,113.49,CUST-2309
+ORD-10004,2024-09-01,Yoga Mat Premium,Sports,West,Ahmedabad,1,33.4,10,30.06,CUST-1418
+ORD-10951,2024-09-01,Plant Pot Ceramic,Home & Garden,Central,Bhopal,1,16.7,0,16.7,CUST-3606
+ORD-11032,2024-09-01,Kitchen Knife Set,Home & Garden,South,Kochi,3,91.43,20,219.43,CUST-2159
+ORD-10055,2024-09-01,Water Bottle Insulated,Sports,North,Chandigarh,1,24.1,0,24.1,CUST-4167
+ORD-10980,2024-09-01,Men's Slim Fit Shirt,Apparel,West,Surat,1,35.9,0,35.9,CUST-2071
+ORD-10962,2024-09-02,Protein Powder 2kg,Sports,North,Delhi,1,47.93,0,47.93,CUST-2235
+ORD-10009,2024-09-02,Lip Gloss Set,Beauty,North,Lucknow,2,20.58,0,41.16,CUST-3600
+ORD-10147,2024-09-03,Plant Pot Ceramic,Home & Garden,North,Lucknow,2,16.81,0,33.62,CUST-4061
+ORD-10205,2024-09-03,Running Shoes X7,Sports,South,Bangalore,4,77.56,5,294.73,CUST-3712
+ORD-11093,2024-09-03,Hair Growth Serum,Beauty,South,Bangalore,1,48.97,10,44.07,CUST-2477
+ORD-10542,2024-09-03,USB-C Hub,Electronics,Central,Bhopal,1,43.04,0,43.04,CUST-1205
+ORD-10804,2024-09-03,Moisturizer SPF50,Beauty,North,Lucknow,1,29.39,0,29.39,CUST-1827
+ORD-10031,2024-09-03,USB-C Hub,Electronics,North,Lucknow,3,37.49,0,112.47,CUST-3196
+ORD-10663,2024-09-03,Kitchen Knife Set,Home & Garden,East,Kolkata,3,88.14,0,264.42,CUST-4678
+ORD-10511,2024-09-04,Sports Socks 6-Pack,Apparel,South,Chennai,1,16.19,15,13.76,CUST-4438
+ORD-10794,2024-09-04,USB-C Hub,Electronics,West,Pune,3,43.18,0,129.54,CUST-2367
+ORD-10328,2024-09-04,Scented Candle Pack,Home & Garden,North,Chandigarh,2,21.21,5,40.3,CUST-3392
+ORD-11087,2024-09-04,Lip Gloss Set,Beauty,West,Ahmedabad,4,21.12,10,76.03,CUST-3475
+ORD-10021,2024-09-04,Men's Slim Fit Shirt,Apparel,Central,Indore,1,32.82,0,32.82,CUST-4406
+ORD-10261,2024-09-04,Plant Pot Ceramic,Home & Garden,North,Jaipur,1,16.83,0,16.83,CUST-2573
+ORD-10696,2024-09-04,Protein Powder 2kg,Sports,Central,Bhopal,1,42.19,0,42.19,CUST-2854
+ORD-10757,2024-09-05,Cotton Bed Sheet Set,Home & Garden,East,Kolkata,2,65.21,5,123.9,CUST-4574
+ORD-10560,2024-09-05,Sports Socks 6-Pack,Apparel,East,Patna,2,14.06,10,25.31,CUST-1908
+ORD-10492,2024-09-05,Cotton Bed Sheet Set,Home & Garden,East,Patna,3,65.19,15,166.23,CUST-1050
+ORD-11171,2024-09-05,Running Shoes X7,Sports,North,Delhi,1,76.09,0,76.09,CUST-4721
+ORD-11046,2024-09-05,Plant Pot Ceramic,Home & Garden,East,Bhubaneswar,1,16.82,10,15.14,CUST-1739
+ORD-10545,2024-09-05,Lip Gloss Set,Beauty,Central,Indore,3,18.69,10,50.46,CUST-1749
+ORD-11155,2024-09-05,Men's Slim Fit Shirt,Apparel,South,Hyderabad,2,32.43,5,61.62,CUST-1192
+ORD-10433,2024-09-05,Moisturizer SPF50,Beauty,South,Kochi,1,28.55,5,27.12,CUST-2244
+ORD-10346,2024-09-05,Bluetooth Speaker,Electronics,East,Patna,1,59.39,10,53.45,CUST-2395
+ORD-10625,2024-09-05,USB-C Hub,Electronics,East,Guwahati,3,41.4,0,124.2,CUST-2961
+ORD-11194,2024-09-06,Face Serum Bundle,Beauty,Central,Nagpur,1,53.76,0,53.76,CUST-2367
+ORD-10750,2024-09-06,Sports Socks 6-Pack,Apparel,South,Kochi,2,13.81,0,27.62,CUST-2111
+ORD-10299,2024-09-06,Moisturizer SPF50,Beauty,West,Ahmedabad,1,28.65,15,24.35,CUST-2958
+ORD-10082,2024-09-06,Hair Growth Serum,Beauty,West,Surat,1,53.6,0,53.6,CUST-4419
+ORD-10574,2024-09-06,Face Serum Bundle,Beauty,West,Pune,5,56.6,0,283.0,CUST-1254
+ORD-10913,2024-09-06,Smart Watch X3,Electronics,East,Patna,4,140.65,0,562.6,CUST-3535
+ORD-10484,2024-09-07,Women's Kurti,Apparel,South,Hyderabad,4,27.41,0,109.64,CUST-2078
+ORD-11044,2024-09-07,Plant Pot Ceramic,Home & Garden,North,Chandigarh,1,17.08,0,17.08,CUST-1669
+ORD-10350,2024-09-07,Cotton Bed Sheet Set,Home & Garden,West,Pune,2,63.08,0,126.16,CUST-1021
+ORD-10613,2024-09-07,Cotton Bed Sheet Set,Home & Garden,West,Pune,4,65.53,0,262.12,CUST-3210
+ORD-10481,2024-09-07,Smart Watch X3,Electronics,South,Kochi,1,157.76,5,149.87,CUST-2967
+ORD-11060,2024-09-07,Running Shoes X7,Sports,Central,Nagpur,1,79.19,15,67.31,CUST-2956
+ORD-10753,2024-09-07,Yoga Mat Premium,Sports,North,Jaipur,2,36.18,0,72.36,CUST-4777
+ORD-10383,2024-09-07,Women's Kurti,Apparel,West,Pune,2,27.94,0,55.88,CUST-2288
+ORD-10162,2024-09-08,Running Shoes X7,Sports,West,Mumbai,1,86.18,20,68.94,CUST-3212
+ORD-10415,2024-09-08,Moisturizer SPF50,Beauty,East,Bhubaneswar,1,28.13,0,28.13,CUST-3432
+ORD-11173,2024-09-08,Sports Socks 6-Pack,Apparel,West,Ahmedabad,2,14.79,0,29.58,CUST-2860
+ORD-10194,2024-09-08,Running Shoes X7,Sports,West,Mumbai,1,83.48,0,83.48,CUST-4090
+ORD-10585,2024-09-08,Women's Kurti,Apparel,South,Hyderabad,1,26.71,0,26.71,CUST-2477
+ORD-10115,2024-09-08,Bluetooth Speaker,Electronics,North,Delhi,5,61.64,0,308.2,CUST-1164
+ORD-10840,2024-09-08,USB-C Hub,Electronics,East,Kolkata,1,41.47,20,33.18,CUST-4074
+ORD-10230,2024-09-08,Bluetooth Speaker,Electronics,West,Surat,1,57.13,10,51.42,CUST-4628
+ORD-11183,2024-09-08,Water Bottle Insulated,Sports,Central,Bhopal,3,24.17,0,72.51,CUST-2012
+ORD-10347,2024-09-08,Sports Socks 6-Pack,Apparel,West,Surat,5,14.57,5,69.21,CUST-4209
+ORD-10929,2024-09-08,Yoga Mat Premium,Sports,North,Delhi,5,35.41,0,177.05,CUST-2514
+ORD-10163,2024-09-08,Face Serum Bundle,Beauty,West,Mumbai,2,50.82,0,101.64,CUST-4235
+ORD-11175,2024-09-08,Water Bottle Insulated,Sports,East,Patna,3,24.49,0,73.47,CUST-4383
+ORD-10102,2024-09-09,Running Shoes X7,Sports,East,Guwahati,1,73.75,0,73.75,CUST-2960
+ORD-10088,2024-09-09,Water Bottle Insulated,Sports,North,Lucknow,3,25.39,0,76.17,CUST-3318
+ORD-10304,2024-09-09,Smart Watch X3,Electronics,South,Kochi,1,139.38,0,139.38,CUST-4305
+ORD-10780,2024-09-10,Scented Candle Pack,Home & Garden,South,Kochi,1,21.82,10,19.64,CUST-4933
+ORD-10873,2024-09-10,Plant Pot Ceramic,Home & Garden,West,Ahmedabad,2,17.06,0,34.12,CUST-2573
+ORD-10362,2024-09-10,Protein Powder 2kg,Sports,East,Bhubaneswar,2,45.35,15,77.1,CUST-2890
+ORD-10592,2024-09-10,Scented Candle Pack,Home & Garden,West,Pune,2,23.74,20,37.98,CUST-4175
+ORD-10175,2024-09-10,Scented Candle Pack,Home & Garden,Central,Nagpur,5,23.36,0,116.8,CUST-3367
+ORD-10356,2024-09-10,Kitchen Knife Set,Home & Garden,West,Ahmedabad,1,86.34,5,82.02,CUST-3432
+ORD-10201,2024-09-10,Hair Growth Serum,Beauty,Central,Nagpur,2,47.37,0,94.74,CUST-2793
+ORD-10239,2024-09-10,Cotton Bed Sheet Set,Home & Garden,South,Bangalore,4,61.28,5,232.86,CUST-4200
+ORD-10462,2024-09-11,Kitchen Knife Set,Home & Garden,East,Bhubaneswar,1,84.09,0,84.09,CUST-1896
+ORD-10278,2024-09-11,Kitchen Knife Set,Home & Garden,Central,Nagpur,2,90.26,5,171.49,CUST-3712
+ORD-10219,2024-09-11,Lip Gloss Set,Beauty,North,Lucknow,4,21.07,5,80.07,CUST-4241
+ORD-11092,2024-09-11,Protein Powder 2kg,Sports,South,Kochi,3,41.44,10,111.89,CUST-2940
+ORD-10659,2024-09-11,Moisturizer SPF50,Beauty,North,Lucknow,1,32.06,0,32.06,CUST-2448
+ORD-10887,2024-09-12,Bluetooth Speaker,Electronics,West,Ahmedabad,1,62.94,10,56.65,CUST-3835
+ORD-10213,2024-09-12,Moisturizer SPF50,Beauty,Central,Raipur,4,28.52,5,108.38,CUST-3336
+ORD-11125,2024-09-12,Women's Kurti,Apparel,North,Delhi,1,26.67,10,24.0,CUST-4436
+ORD-10943,2024-09-12,Denim Jeans,Apparel,West,Mumbai,1,51.1,0,51.1,CUST-1716
+ORD-10221,2024-09-13,Kitchen Knife Set,Home & Garden,South,Chennai,4,83.06,0,332.24,CUST-1612
+ORD-11148,2024-09-13,Lip Gloss Set,Beauty,North,Lucknow,3,19.1,20,45.84,CUST-4962
+ORD-10186,2024-09-13,Protein Powder 2kg,Sports,West,Ahmedabad,1,42.25,0,42.25,CUST-2763
+ORD-11006,2024-09-13,Wireless Earbuds Pro,Electronics,South,Hyderabad,2,85.32,10,153.58,CUST-4947
+ORD-10323,2024-09-13,Denim Jeans,Apparel,West,Pune,1,52.95,0,52.95,CUST-4919
+ORD-10353,2024-09-13,Hair Growth Serum,Beauty,Central,Nagpur,1,49.09,0,49.09,CUST-4691
+ORD-10878,2024-09-13,Men's Slim Fit Shirt,Apparel,South,Bangalore,2,33.5,0,67.0,CUST-4012
+ORD-10842,2024-09-14,Bluetooth Speaker,Electronics,West,Ahmedabad,2,63.86,0,127.72,CUST-1044
+ORD-10046,2024-09-14,Hair Growth Serum,Beauty,North,Lucknow,2,48.0,15,81.6,CUST-1208
+ORD-10971,2024-09-14,Sports Socks 6-Pack,Apparel,West,Surat,1,14.77,20,11.82,CUST-2752
+ORD-10208,2024-09-14,Moisturizer SPF50,Beauty,North,Chandigarh,1,31.27,0,31.27,CUST-1563
+ORD-10733,2024-09-14,Denim Jeans,Apparel,Central,Nagpur,2,52.33,0,104.66,CUST-4382
+ORD-10952,2024-09-14,Lip Gloss Set,Beauty,North,Lucknow,2,21.39,0,42.78,CUST-4139
+ORD-10895,2024-09-15,Yoga Mat Premium,Sports,West,Surat,2,32.59,0,65.18,CUST-2821
+ORD-10597,2024-09-15,Smart Watch X3,Electronics,West,Mumbai,1,150.06,0,150.06,CUST-3809
+ORD-10684,2024-09-15,Kitchen Knife Set,Home & Garden,East,Kolkata,3,90.34,20,216.82,CUST-1425
+ORD-10157,2024-09-16,USB-C Hub,Electronics,West,Surat,4,38.58,5,146.6,CUST-1889
+ORD-10882,2024-09-16,Sports Socks 6-Pack,Apparel,North,Chandigarh,1,15.74,20,12.59,CUST-3778
+ORD-10544,2024-09-16,USB-C Hub,Electronics,North,Delhi,1,37.68,5,35.8,CUST-2346
+ORD-10419,2024-09-16,Men's Slim Fit Shirt,Apparel,South,Kochi,1,34.44,5,32.72,CUST-3202
+ORD-10548,2024-09-16,Yoga Mat Premium,Sports,North,Jaipur,3,35.99,0,107.97,CUST-2555
+ORD-10171,2024-09-17,Protein Powder 2kg,Sports,South,Bangalore,1,47.35,0,47.35,CUST-3988
+ORD-11154,2024-09-17,Smart Watch X3,Electronics,Central,Indore,1,161.87,0,161.87,CUST-3785
+ORD-10648,2024-09-17,Smart Watch X3,Electronics,Central,Bhopal,2,148.53,0,297.06,CUST-3690
+ORD-10710,2024-09-17,Hair Growth Serum,Beauty,Central,Indore,3,49.5,0,148.5,CUST-3823
+ORD-11143,2024-09-17,Running Shoes X7,Sports,East,Kolkata,2,73.65,0,147.3,CUST-1710
+ORD-11078,2024-09-17,Face Serum Bundle,Beauty,Central,Raipur,4,51.62,5,196.16,CUST-3646
+ORD-10039,2024-09-18,Water Bottle Insulated,Sports,South,Bangalore,2,23.15,0,46.3,CUST-3692
+ORD-10505,2024-09-18,Yoga Mat Premium,Sports,Central,Raipur,2,34.15,0,68.3,CUST-4663
+ORD-10374,2024-09-18,Wireless Earbuds Pro,Electronics,West,Mumbai,2,85.16,20,136.26,CUST-1999
+ORD-11135,2024-09-18,Men's Slim Fit Shirt,Apparel,North,Chandigarh,1,37.71,10,33.94,CUST-3201
+ORD-10212,2024-09-19,Water Bottle Insulated,Sports,Central,Indore,3,26.12,0,78.36,CUST-1979
+ORD-11187,2024-09-19,Men's Slim Fit Shirt,Apparel,West,Surat,1,35.44,5,33.67,CUST-4238
+ORD-10610,2024-09-19,Plant Pot Ceramic,Home & Garden,South,Hyderabad,1,16.86,5,16.02,CUST-1335
+ORD-10987,2024-09-19,Smart Watch X3,Electronics,North,Lucknow,1,155.8,0,155.8,CUST-4650
+ORD-10177,2024-09-19,USB-C Hub,Electronics,West,Pune,3,42.2,20,101.28,CUST-4352
+ORD-10258,2024-09-20,Cotton Bed Sheet Set,Home & Garden,South,Chennai,2,61.43,0,122.86,CUST-2902
+ORD-10316,2024-09-20,Hair Growth Serum,Beauty,North,Chandigarh,5,50.16,0,250.8,CUST-2127
+ORD-10267,2024-09-20,Lip Gloss Set,Beauty,East,Kolkata,1,19.83,0,19.83,CUST-4380
+ORD-11036,2024-09-20,Scented Candle Pack,Home & Garden,West,Ahmedabad,1,23.2,0,23.2,CUST-4813
+ORD-11007,2024-09-20,Kitchen Knife Set,Home & Garden,West,Mumbai,3,84.0,5,239.4,CUST-4551
+ORD-11021,2024-09-20,Yoga Mat Premium,Sports,West,Mumbai,1,35.56,10,32.0,CUST-4021
+ORD-10992,2024-09-20,Cotton Bed Sheet Set,Home & Garden,East,Patna,2,68.2,0,136.4,CUST-3765
+ORD-11109,2024-09-20,Protein Powder 2kg,Sports,West,Ahmedabad,1,42.45,0,42.45,CUST-2687
+ORD-11153,2024-09-20,Women's Kurti,Apparel,East,Guwahati,1,27.66,5,26.28,CUST-3662
+ORD-10382,2024-09-20,Running Shoes X7,Sports,East,Guwahati,2,80.95,0,161.9,CUST-2993
+ORD-10799,2024-09-20,Women's Kurti,Apparel,Central,Raipur,3,27.6,5,78.66,CUST-4420
+ORD-10482,2024-09-20,Protein Powder 2kg,Sports,North,Chandigarh,1,43.49,0,43.49,CUST-4456
+ORD-10781,2024-09-20,Protein Powder 2kg,Sports,North,Lucknow,1,44.97,0,44.97,CUST-4307
+ORD-10268,2024-09-21,Sports Socks 6-Pack,Apparel,West,Mumbai,1,14.02,0,14.02,CUST-2388
+ORD-10279,2024-09-21,Kitchen Knife Set,Home & Garden,East,Patna,4,89.41,0,357.64,CUST-3237
+ORD-10436,2024-09-21,Lip Gloss Set,Beauty,East,Kolkata,4,18.4,5,69.92,CUST-4477
+ORD-10501,2024-09-21,Lip Gloss Set,Beauty,West,Pune,1,20.66,0,20.66,CUST-4196
+ORD-10010,2024-09-22,Yoga Mat Premium,Sports,East,Bhubaneswar,1,34.32,20,27.46,CUST-3621
+ORD-10338,2024-09-22,Lip Gloss Set,Beauty,South,Kochi,1,21.46,0,21.46,CUST-1996
+ORD-10561,2024-09-22,Wireless Earbuds Pro,Electronics,South,Hyderabad,2,88.17,0,176.34,CUST-4673
+ORD-11015,2024-09-22,Smart Watch X3,Electronics,West,Mumbai,2,156.92,0,313.84,CUST-3263
+ORD-10801,2024-09-22,Lip Gloss Set,Beauty,North,Chandigarh,1,18.49,20,14.79,CUST-3566
+ORD-10138,2024-09-22,Lip Gloss Set,Beauty,South,Bangalore,1,19.71,5,18.72,CUST-1737
+ORD-10439,2024-09-22,Plant Pot Ceramic,Home & Garden,Central,Nagpur,2,18.01,5,34.22,CUST-2615
+ORD-10075,2024-09-22,Running Shoes X7,Sports,West,Mumbai,1,77.83,0,77.83,CUST-1255
+ORD-11151,2024-09-23,Denim Jeans,Apparel,West,Pune,1,47.02,0,47.02,CUST-2063
+ORD-11190,2024-09-23,Bluetooth Speaker,Electronics,North,Delhi,1,60.17,0,60.17,CUST-1168
+ORD-10631,2024-09-23,Sports Socks 6-Pack,Apparel,East,Patna,1,15.44,15,13.12,CUST-3443
+ORD-10215,2024-09-23,Protein Powder 2kg,Sports,West,Pune,3,41.77,0,125.31,CUST-2520
+ORD-10092,2024-09-23,Scented Candle Pack,Home & Garden,West,Ahmedabad,1,22.05,15,18.74,CUST-2142
+ORD-10322,2024-09-24,Protein Powder 2kg,Sports,North,Jaipur,2,45.73,10,82.31,CUST-1770
+ORD-10877,2024-09-24,Wireless Earbuds Pro,Electronics,North,Delhi,1,93.17,0,93.17,CUST-1867
+ORD-11131,2024-09-25,USB-C Hub,Electronics,North,Chandigarh,3,40.54,0,121.62,CUST-4081
+ORD-10236,2024-09-25,Moisturizer SPF50,Beauty,South,Chennai,1,29.01,0,29.01,CUST-3939
+ORD-10778,2024-09-25,Men's Slim Fit Shirt,Apparel,West,Pune,1,34.32,10,30.89,CUST-4736
+ORD-10779,2024-09-25,Hair Growth Serum,Beauty,East,Bhubaneswar,1,47.15,10,42.44,CUST-1210
+ORD-10967,2024-09-25,USB-C Hub,Electronics,Central,Raipur,1,40.56,0,40.56,CUST-4922
+ORD-10891,2024-09-25,Lip Gloss Set,Beauty,Central,Bhopal,1,20.39,0,20.39,CUST-1217
+ORD-10197,2024-09-26,Face Serum Bundle,Beauty,East,Patna,2,53.32,0,106.64,CUST-1233
+ORD-10510,2024-09-26,Cotton Bed Sheet Set,Home & Garden,Central,Raipur,1,64.64,5,61.41,CUST-4376
+ORD-10305,2024-09-26,Moisturizer SPF50,Beauty,West,Surat,1,27.61,0,27.61,CUST-1299
+ORD-10160,2024-09-26,Bluetooth Speaker,Electronics,East,Kolkata,1,58.39,20,46.71,CUST-4223
+ORD-11038,2024-09-26,Smart Watch X3,Electronics,North,Jaipur,1,147.46,0,147.46,CUST-4965
+ORD-10985,2024-09-26,Denim Jeans,Apparel,South,Bangalore,2,49.12,0,98.24,CUST-4976
+ORD-10076,2024-09-26,Protein Powder 2kg,Sports,West,Surat,4,45.6,5,173.28,CUST-4509
+ORD-10973,2024-09-27,Kitchen Knife Set,Home & Garden,West,Surat,1,92.27,0,92.27,CUST-1587
+ORD-10720,2024-09-27,Protein Powder 2kg,Sports,East,Kolkata,1,45.99,0,45.99,CUST-4045
+ORD-11004,2024-09-27,Water Bottle Insulated,Sports,North,Chandigarh,1,26.18,0,26.18,CUST-2988
+ORD-10087,2024-09-27,Wireless Earbuds Pro,Electronics,Central,Raipur,1,93.09,0,93.09,CUST-3828
+ORD-10003,2024-09-27,Wireless Earbuds Pro,Electronics,East,Guwahati,1,91.28,10,82.15,CUST-1026
+ORD-10806,2024-09-28,Kitchen Knife Set,Home & Garden,West,Ahmedabad,3,84.85,10,229.1,CUST-4367
+ORD-10326,2024-09-28,Cotton Bed Sheet Set,Home & Garden,South,Hyderabad,1,63.53,10,57.18,CUST-2908
+ORD-10960,2024-09-28,Water Bottle Insulated,Sports,North,Chandigarh,2,24.22,0,48.44,CUST-1321
+ORD-11066,2024-09-28,Sports Socks 6-Pack,Apparel,West,Ahmedabad,5,15.88,0,79.4,CUST-1758
+ORD-10829,2024-09-28,Protein Powder 2kg,Sports,North,Lucknow,1,47.11,5,44.75,CUST-4762
+ORD-10385,2024-09-28,Women's Kurti,Apparel,East,Guwahati,1,27.95,5,26.55,CUST-2818
+ORD-10724,2024-09-29,Scented Candle Pack,Home & Garden,West,Ahmedabad,2,23.74,0,47.48,CUST-1426
+ORD-10654,2024-09-29,Scented Candle Pack,Home & Garden,East,Kolkata,2,22.4,0,44.8,CUST-3102
+ORD-10764,2024-09-29,Sports Socks 6-Pack,Apparel,East,Bhubaneswar,2,14.34,0,28.68,CUST-1325
+ORD-11164,2024-09-29,Cotton Bed Sheet Set,Home & Garden,South,Kochi,1,66.03,5,62.73,CUST-1043
+ORD-10266,2024-09-29,Face Serum Bundle,Beauty,West,Surat,1,54.12,5,51.41,CUST-1797
+ORD-11199,2024-09-30,Cotton Bed Sheet Set,Home & Garden,North,Chandigarh,1,65.15,10,58.64,CUST-4103
+ORD-10628,2024-09-30,Yoga Mat Premium,Sports,South,Bangalore,2,34.46,15,58.58,CUST-3611
+ORD-10399,2024-09-30,Bluetooth Speaker,Electronics,West,Surat,2,61.88,10,111.38,CUST-4259
+ORD-10463,2024-09-30,Wireless Earbuds Pro,Electronics,East,Kolkata,1,91.63,10,82.47,CUST-2395
+ORD-10620,2024-09-30,Men's Slim Fit Shirt,Apparel,East,Patna,3,33.66,0,100.98,CUST-1712
+ORD-10389,2024-09-30,Smart Watch X3,Electronics,West,Surat,2,161.74,0,323.48,CUST-4399
+ORD-10852,2024-09-30,Yoga Mat Premium,Sports,South,Kochi,1,36.37,10,32.73,CUST-3181
+ORD-10218,2024-09-30,Lip Gloss Set,Beauty,Central,Raipur,1,20.0,0,20.0,CUST-1334
+ORD-10743,2024-09-30,Denim Jeans,Apparel,North,Jaipur,1,48.78,0,48.78,CUST-3432
+ORD-10448,2024-10-01,Wireless Earbuds Pro,Electronics,North,Chandigarh,1,80.45,0,80.45,CUST-3581
+ORD-11156,2024-10-01,Face Serum Bundle,Beauty,Central,Raipur,1,45.93,0,45.93,CUST-4604
+ORD-10400,2024-10-01,Women's Kurti,Apparel,South,Kochi,3,23.77,0,71.31,CUST-2161
+ORD-10559,2024-10-01,Hair Growth Serum,Beauty,South,Chennai,3,44.83,0,134.49,CUST-4143
+ORD-10420,2024-10-01,Sports Socks 6-Pack,Apparel,North,Delhi,1,12.76,0,12.76,CUST-4309
+ORD-10108,2024-10-01,Bluetooth Speaker,Electronics,North,Chandigarh,2,48.19,0,96.38,CUST-3823
+ORD-10332,2024-10-02,Women's Kurti,Apparel,Central,Nagpur,2,25.08,0,50.16,CUST-4350
+ORD-10432,2024-10-02,Men's Slim Fit Shirt,Apparel,Central,Raipur,1,29.58,0,29.58,CUST-4460
+ORD-10158,2024-10-02,Plant Pot Ceramic,Home & Garden,South,Bangalore,3,14.31,5,40.78,CUST-3230
+ORD-11179,2024-10-02,Yoga Mat Premium,Sports,West,Mumbai,1,30.59,0,30.59,CUST-4225
+ORD-10711,2024-10-02,Cotton Bed Sheet Set,Home & Garden,South,Bangalore,1,51.17,5,48.61,CUST-3289
+ORD-10093,2024-10-02,Plant Pot Ceramic,Home & Garden,North,Jaipur,2,15.7,0,31.4,CUST-3024
+ORD-11108,2024-10-02,Denim Jeans,Apparel,West,Surat,2,40.78,0,81.56,CUST-3385
+ORD-10767,2024-10-03,Face Serum Bundle,Beauty,Central,Bhopal,2,50.39,10,90.7,CUST-1270
+ORD-10919,2024-10-03,Moisturizer SPF50,Beauty,South,Hyderabad,3,27.31,10,73.74,CUST-4853
+ORD-11057,2024-10-03,Sports Socks 6-Pack,Apparel,North,Delhi,3,12.77,0,38.31,CUST-4626
+ORD-11063,2024-10-04,USB-C Hub,Electronics,South,Hyderabad,1,34.46,10,31.01,CUST-1066
+ORD-10095,2024-10-04,Face Serum Bundle,Beauty,East,Bhubaneswar,1,48.39,0,48.39,CUST-4105
+ORD-10550,2024-10-04,Smart Watch X3,Electronics,North,Lucknow,1,135.0,0,135.0,CUST-4045
+ORD-10077,2024-10-04,Denim Jeans,Apparel,South,Chennai,4,41.12,0,164.48,CUST-4652
+ORD-10982,2024-10-04,USB-C Hub,Electronics,South,Hyderabad,3,33.68,0,101.04,CUST-1724
+ORD-10689,2024-10-04,Plant Pot Ceramic,Home & Garden,East,Guwahati,2,15.63,0,31.26,CUST-2422
+ORD-10071,2024-10-04,Sports Socks 6-Pack,Apparel,South,Kochi,2,13.19,0,26.38,CUST-4402
+ORD-10297,2024-10-04,Hair Growth Serum,Beauty,South,Chennai,1,41.54,0,41.54,CUST-3735
+ORD-10535,2024-10-04,Wireless Earbuds Pro,Electronics,North,Delhi,1,75.03,0,75.03,CUST-2943
+ORD-10394,2024-10-05,Moisturizer SPF50,Beauty,East,Kolkata,1,26.51,0,26.51,CUST-1242
+ORD-10052,2024-10-05,Yoga Mat Premium,Sports,Central,Bhopal,4,27.48,5,104.42,CUST-2360
+ORD-10451,2024-10-05,Plant Pot Ceramic,Home & Garden,North,Jaipur,3,15.03,0,45.09,CUST-3798
+ORD-10861,2024-10-05,Bluetooth Speaker,Electronics,Central,Bhopal,1,53.14,5,50.48,CUST-4289
+ORD-11099,2024-10-06,Hair Growth Serum,Beauty,Central,Nagpur,3,45.21,5,128.85,CUST-1601
+ORD-10200,2024-10-06,Sports Socks 6-Pack,Apparel,East,Bhubaneswar,4,12.64,10,45.5,CUST-4429
+ORD-11177,2024-10-06,Protein Powder 2kg,Sports,East,Patna,1,35.36,0,35.36,CUST-1713
+ORD-10572,2024-10-07,Lip Gloss Set,Beauty,East,Guwahati,2,18.06,0,36.12,CUST-4594
+ORD-11081,2024-10-07,Plant Pot Ceramic,Home & Garden,North,Lucknow,2,15.02,0,30.04,CUST-4855
+ORD-10026,2024-10-07,Plant Pot Ceramic,Home & Garden,North,Chandigarh,1,14.12,5,13.41,CUST-3410
+ORD-10421,2024-10-08,Running Shoes X7,Sports,East,Guwahati,2,70.86,5,134.63,CUST-3634
+ORD-10649,2024-10-08,Men's Slim Fit Shirt,Apparel,South,Chennai,3,29.79,5,84.9,CUST-3519
+ORD-10422,2024-10-08,Bluetooth Speaker,Electronics,South,Kochi,2,53.82,0,107.64,CUST-1353
+ORD-10760,2024-10-08,Moisturizer SPF50,Beauty,West,Pune,1,27.16,10,24.44,CUST-3687
+ORD-11042,2024-10-08,Scented Candle Pack,Home & Garden,South,Hyderabad,2,20.36,0,40.72,CUST-2282
+ORD-10309,2024-10-09,Women's Kurti,Apparel,North,Lucknow,1,25.67,0,25.67,CUST-1521
+ORD-10280,2024-10-09,Lip Gloss Set,Beauty,West,Ahmedabad,2,16.15,0,32.3,CUST-3285
+ORD-11147,2024-10-09,Plant Pot Ceramic,Home & Garden,South,Bangalore,1,14.61,0,14.61,CUST-2151
+ORD-10775,2024-10-09,Running Shoes X7,Sports,South,Hyderabad,1,64.5,5,61.28,CUST-3918
+ORD-10728,2024-10-09,Women's Kurti,Apparel,Central,Indore,1,23.61,15,20.07,CUST-1000
+ORD-10231,2024-10-09,Smart Watch X3,Electronics,South,Hyderabad,2,137.47,0,274.94,CUST-2037
+ORD-10756,2024-10-09,Face Serum Bundle,Beauty,Central,Nagpur,4,50.1,0,200.4,CUST-2399
+ORD-10068,2024-10-10,Cotton Bed Sheet Set,Home & Garden,East,Bhubaneswar,1,56.9,10,51.21,CUST-4524
+ORD-10991,2024-10-10,Denim Jeans,Apparel,East,Guwahati,1,43.82,5,41.63,CUST-2296
+ORD-10612,2024-10-10,Bluetooth Speaker,Electronics,West,Mumbai,3,52.07,10,140.59,CUST-3371
+ORD-10277,2024-10-10,Plant Pot Ceramic,Home & Garden,South,Bangalore,1,14.57,0,14.57,CUST-3504
+ORD-11054,2024-10-10,Bluetooth Speaker,Electronics,East,Guwahati,1,48.99,0,48.99,CUST-4157
+ORD-10885,2024-10-10,Lip Gloss Set,Beauty,East,Guwahati,1,17.21,0,17.21,CUST-4240
+ORD-10924,2024-10-10,Water Bottle Insulated,Sports,West,Ahmedabad,1,20.71,5,19.67,CUST-2336
+ORD-10821,2024-10-10,USB-C Hub,Electronics,South,Chennai,1,34.8,10,31.32,CUST-3182
+ORD-10117,2024-10-11,Kitchen Knife Set,Home & Garden,Central,Raipur,1,74.45,5,70.73,CUST-4513
+ORD-10386,2024-10-11,Kitchen Knife Set,Home & Garden,North,Delhi,3,73.07,0,219.21,CUST-1920
+ORD-10390,2024-10-11,Water Bottle Insulated,Sports,South,Chennai,1,20.73,10,18.66,CUST-2798
+ORD-11005,2024-10-11,Women's Kurti,Apparel,Central,Raipur,2,22.03,0,44.06,CUST-1558
+ORD-10619,2024-10-11,Cotton Bed Sheet Set,Home & Garden,South,Kochi,4,51.17,5,194.45,CUST-1422
+ORD-10121,2024-10-11,Men's Slim Fit Shirt,Apparel,South,Kochi,2,30.98,0,61.96,CUST-3249
+ORD-10036,2024-10-12,Women's Kurti,Apparel,East,Guwahati,1,23.02,15,19.57,CUST-3372
+ORD-10708,2024-10-12,Sports Socks 6-Pack,Apparel,North,Delhi,1,12.74,5,12.1,CUST-2386
+ORD-10114,2024-10-12,Plant Pot Ceramic,Home & Garden,North,Delhi,4,15.87,5,60.31,CUST-1105
+ORD-10518,2024-10-12,Yoga Mat Premium,Sports,West,Pune,1,29.6,5,28.12,CUST-3970
+ORD-10271,2024-10-12,Men's Slim Fit Shirt,Apparel,North,Lucknow,1,32.08,5,30.48,CUST-2225
+ORD-11124,2024-10-12,Denim Jeans,Apparel,West,Pune,3,42.51,0,127.53,CUST-3696
+ORD-10272,2024-10-12,Denim Jeans,Apparel,South,Kochi,2,41.13,10,74.03,CUST-2508
+ORD-10531,2024-10-13,Running Shoes X7,Sports,South,Kochi,1,64.6,15,54.91,CUST-4760
+ORD-10681,2024-10-13,Sports Socks 6-Pack,Apparel,East,Patna,4,13.31,15,45.25,CUST-4063
+ORD-10379,2024-10-13,Kitchen Knife Set,Home & Garden,East,Patna,2,77.85,5,147.92,CUST-2425
+ORD-10504,2024-10-13,Plant Pot Ceramic,Home & Garden,East,Kolkata,2,14.66,0,29.32,CUST-2827
+ORD-10074,2024-10-13,Water Bottle Insulated,Sports,South,Hyderabad,4,19.82,0,79.28,CUST-2568
+ORD-11111,2024-10-13,Men's Slim Fit Shirt,Apparel,South,Kochi,3,30.14,5,85.9,CUST-2802
+ORD-10738,2024-10-13,Running Shoes X7,Sports,South,Bangalore,1,69.88,20,55.9,CUST-4977
+ORD-10732,2024-10-13,Lip Gloss Set,Beauty,Central,Bhopal,1,17.84,0,17.84,CUST-2637
+ORD-10187,2024-10-13,Yoga Mat Premium,Sports,North,Chandigarh,2,31.33,10,56.39,CUST-1295
+ORD-10445,2024-10-13,Sports Socks 6-Pack,Apparel,North,Lucknow,1,13.17,15,11.19,CUST-2623
+ORD-10127,2024-10-14,Hair Growth Serum,Beauty,Central,Indore,3,41.02,0,123.06,CUST-3404
+ORD-10990,2024-10-14,USB-C Hub,Electronics,South,Chennai,2,31.48,5,59.81,CUST-2730
+ORD-10770,2024-10-14,Sports Socks 6-Pack,Apparel,Central,Nagpur,2,12.64,10,22.75,CUST-1173
+ORD-10907,2024-10-14,Water Bottle Insulated,Sports,North,Delhi,2,20.92,0,41.84,CUST-2468
+ORD-11166,2024-10-14,Wireless Earbuds Pro,Electronics,South,Hyderabad,2,71.69,0,143.38,CUST-3921
+ORD-10438,2024-10-14,Face Serum Bundle,Beauty,North,Chandigarh,4,46.89,5,178.18,CUST-2525
+ORD-10293,2024-10-15,Protein Powder 2kg,Sports,West,Ahmedabad,1,37.99,0,37.99,CUST-1762
+ORD-10508,2024-10-15,Wireless Earbuds Pro,Electronics,East,Bhubaneswar,2,77.73,0,155.46,CUST-2033
+ORD-11161,2024-10-15,Sports Socks 6-Pack,Apparel,South,Chennai,2,12.9,0,25.8,CUST-1248
+ORD-10404,2024-10-15,Moisturizer SPF50,Beauty,North,Lucknow,1,24.92,0,24.92,CUST-3721
+ORD-11141,2024-10-15,Hair Growth Serum,Beauty,Central,Indore,2,45.75,5,86.92,CUST-2118
+ORD-11030,2024-10-16,Wireless Earbuds Pro,Electronics,West,Surat,3,81.73,10,220.67,CUST-3024
+ORD-10944,2024-10-16,Women's Kurti,Apparel,South,Bangalore,1,25.06,0,25.06,CUST-3009
+ORD-10893,2024-10-16,Yoga Mat Premium,Sports,West,Mumbai,1,29.1,0,29.1,CUST-2029
+ORD-10717,2024-10-16,Moisturizer SPF50,Beauty,South,Hyderabad,1,25.59,0,25.59,CUST-4420
+ORD-10063,2024-10-16,Yoga Mat Premium,Sports,East,Patna,1,31.33,0,31.33,CUST-1860
+ORD-10166,2024-10-17,Men's Slim Fit Shirt,Apparel,North,Delhi,2,31.69,5,60.21,CUST-2235
+ORD-11167,2024-10-17,Bluetooth Speaker,Electronics,East,Bhubaneswar,4,47.94,0,191.76,CUST-2455
+ORD-10013,2024-10-17,Protein Powder 2kg,Sports,East,Guwahati,4,39.12,0,156.48,CUST-1571
+ORD-10932,2024-10-17,Running Shoes X7,Sports,Central,Indore,1,73.11,0,73.11,CUST-3078
+ORD-11152,2024-10-18,Denim Jeans,Apparel,Central,Indore,1,43.7,20,34.96,CUST-3838
+ORD-10315,2024-10-18,Men's Slim Fit Shirt,Apparel,Central,Bhopal,3,30.84,0,92.52,CUST-3449
+ORD-10525,2024-10-18,Hair Growth Serum,Beauty,East,Kolkata,1,40.52,10,36.47,CUST-3360
+ORD-10812,2024-10-18,Women's Kurti,Apparel,East,Bhubaneswar,2,23.98,0,47.96,CUST-4863
+ORD-10524,2024-10-19,Plant Pot Ceramic,Home & Garden,North,Chandigarh,3,15.26,5,43.49,CUST-1724
+ORD-10726,2024-10-19,Plant Pot Ceramic,Home & Garden,Central,Indore,2,16.51,10,29.72,CUST-2688
+ORD-10772,2024-10-20,Smart Watch X3,Electronics,North,Jaipur,1,123.5,10,111.15,CUST-2889
+ORD-11028,2024-10-20,Bluetooth Speaker,Electronics,Central,Bhopal,1,53.86,0,53.86,CUST-3531
+ORD-10377,2024-10-20,Protein Powder 2kg,Sports,South,Kochi,1,39.49,0,39.49,CUST-4081
+ORD-10537,2024-10-21,Sports Socks 6-Pack,Apparel,East,Bhubaneswar,1,13.55,0,13.55,CUST-3530
+ORD-11149,2024-10-21,Lip Gloss Set,Beauty,North,Jaipur,4,17.55,0,70.2,CUST-1803
+ORD-10220,2024-10-21,Running Shoes X7,Sports,North,Lucknow,4,67.69,10,243.68,CUST-4108
+ORD-11008,2024-10-21,Bluetooth Speaker,Electronics,Central,Raipur,4,52.39,10,188.6,CUST-2625
+ORD-10253,2024-10-21,Lip Gloss Set,Beauty,Central,Indore,3,16.31,5,46.48,CUST-3256
+ORD-10552,2024-10-21,Sports Socks 6-Pack,Apparel,North,Chandigarh,1,13.08,5,12.43,CUST-1608
+ORD-11137,2024-10-21,Moisturizer SPF50,Beauty,East,Bhubaneswar,1,27.26,0,27.26,CUST-3448
+ORD-10250,2024-10-22,Scented Candle Pack,Home & Garden,West,Mumbai,1,18.97,0,18.97,CUST-2908
+ORD-10337,2024-10-22,Yoga Mat Premium,Sports,North,Delhi,2,28.51,5,54.17,CUST-2033
+ORD-10892,2024-10-22,Protein Powder 2kg,Sports,North,Chandigarh,2,41.11,0,82.22,CUST-1722
+ORD-10352,2024-10-22,Women's Kurti,Apparel,East,Kolkata,1,23.24,0,23.24,CUST-3449
+ORD-10397,2024-10-23,Cotton Bed Sheet Set,Home & Garden,South,Chennai,1,57.45,5,54.58,CUST-4593
+ORD-10128,2024-10-23,Denim Jeans,Apparel,Central,Raipur,3,42.13,0,126.39,CUST-2361
+ORD-11123,2024-10-24,Moisturizer SPF50,Beauty,East,Kolkata,2,23.8,15,40.46,CUST-3219
+ORD-10530,2024-10-24,Smart Watch X3,Electronics,South,Hyderabad,1,127.91,0,127.91,CUST-2776
+ORD-10869,2024-10-24,Cotton Bed Sheet Set,Home & Garden,South,Hyderabad,4,55.9,0,223.6,CUST-4849
+ORD-11027,2024-10-24,Denim Jeans,Apparel,North,Delhi,4,43.49,5,165.26,CUST-4714
+ORD-10081,2024-10-24,Running Shoes X7,Sports,Central,Bhopal,1,66.68,0,66.68,CUST-2338
+ORD-10575,2024-10-24,Moisturizer SPF50,Beauty,North,Delhi,1,25.3,5,24.04,CUST-3766
+ORD-10273,2024-10-25,Hair Growth Serum,Beauty,West,Surat,2,44.51,5,84.57,CUST-3818
+ORD-10008,2024-10-25,Water Bottle Insulated,Sports,Central,Raipur,1,21.7,0,21.7,CUST-2516
+ORD-10921,2024-10-25,Bluetooth Speaker,Electronics,North,Lucknow,1,48.12,0,48.12,CUST-1836
+ORD-10514,2024-10-25,Running Shoes X7,Sports,East,Bhubaneswar,4,71.31,10,256.72,CUST-3457
+ORD-10468,2024-10-25,Lip Gloss Set,Beauty,North,Chandigarh,1,17.63,0,17.63,CUST-1727
+ORD-11150,2024-10-25,Cotton Bed Sheet Set,Home & Garden,North,Lucknow,2,55.19,5,104.86,CUST-3702
+ORD-10680,2024-10-25,Bluetooth Speaker,Electronics,North,Lucknow,1,49.5,0,49.5,CUST-2095
+ORD-11049,2024-10-26,USB-C Hub,Electronics,Central,Nagpur,1,36.61,0,36.61,CUST-2530
+ORD-10815,2024-10-26,Scented Candle Pack,Home & Garden,South,Kochi,2,18.96,10,34.13,CUST-3920
+ORD-11196,2024-10-26,Protein Powder 2kg,Sports,West,Pune,5,39.79,5,189.0,CUST-4737
+ORD-10796,2024-10-26,Bluetooth Speaker,Electronics,South,Hyderabad,3,47.84,0,143.52,CUST-2622
+ORD-11159,2024-10-26,Wireless Earbuds Pro,Electronics,East,Patna,3,73.4,0,220.2,CUST-4927
+ORD-11003,2024-10-26,Scented Candle Pack,Home & Garden,South,Hyderabad,2,18.78,5,35.68,CUST-2662
+ORD-10116,2024-10-26,Yoga Mat Premium,Sports,East,Guwahati,4,28.23,5,107.27,CUST-3600
+ORD-11061,2024-10-27,Moisturizer SPF50,Beauty,North,Chandigarh,2,24.68,0,49.36,CUST-2751
+ORD-10555,2024-10-27,Smart Watch X3,Electronics,East,Guwahati,1,122.09,0,122.09,CUST-4281
+ORD-10949,2024-10-27,Denim Jeans,Apparel,East,Guwahati,3,43.36,0,130.08,CUST-3843
+ORD-11051,2024-10-27,Kitchen Knife Set,Home & Garden,South,Hyderabad,2,70.44,15,119.75,CUST-3687
+ORD-10768,2024-10-27,Yoga Mat Premium,Sports,Central,Raipur,3,29.69,0,89.07,CUST-2874
+ORD-10615,2024-10-27,Moisturizer SPF50,Beauty,North,Delhi,1,25.5,5,24.22,CUST-4473
+ORD-10384,2024-10-28,Plant Pot Ceramic,Home & Garden,East,Patna,4,15.25,0,61.0,CUST-2572
+ORD-10265,2024-10-28,Sports Socks 6-Pack,Apparel,Central,Raipur,1,11.74,0,11.74,CUST-1548
+ORD-11146,2024-10-28,Sports Socks 6-Pack,Apparel,South,Bangalore,3,13.38,20,32.11,CUST-1511
+ORD-11118,2024-10-28,Lip Gloss Set,Beauty,North,Delhi,1,17.19,5,16.33,CUST-4687
+ORD-11084,2024-10-28,Kitchen Knife Set,Home & Garden,South,Bangalore,2,82.6,0,165.2,CUST-2068
+ORD-10184,2024-10-28,Men's Slim Fit Shirt,Apparel,North,Jaipur,1,30.59,5,29.06,CUST-3158
+ORD-10736,2024-10-28,Scented Candle Pack,Home & Garden,Central,Nagpur,3,18.69,5,53.27,CUST-3467
+ORD-11158,2024-10-29,Protein Powder 2kg,Sports,North,Lucknow,1,39.01,0,39.01,CUST-2769
+ORD-11103,2024-10-29,Women's Kurti,Apparel,South,Hyderabad,3,22.5,0,67.5,CUST-4262
+ORD-10428,2024-10-30,Face Serum Bundle,Beauty,West,Mumbai,1,46.81,0,46.81,CUST-4534
+ORD-10199,2024-10-30,Men's Slim Fit Shirt,Apparel,South,Chennai,1,31.22,5,29.66,CUST-2316
+ORD-10089,2024-10-30,Smart Watch X3,Electronics,South,Kochi,2,118.7,5,225.53,CUST-1051
+ORD-11045,2024-10-30,Plant Pot Ceramic,Home & Garden,South,Kochi,1,14.94,5,14.19,CUST-2987
+ORD-11121,2024-10-31,Sports Socks 6-Pack,Apparel,East,Guwahati,1,13.56,0,13.56,CUST-1187
+ORD-10646,2024-10-31,Running Shoes X7,Sports,East,Guwahati,1,65.41,0,65.41,CUST-3494
+ORD-10490,2024-10-31,Protein Powder 2kg,Sports,West,Pune,1,35.66,5,33.88,CUST-1827
+ORD-10474,2024-10-31,Scented Candle Pack,Home & Garden,East,Guwahati,1,19.15,10,17.24,CUST-4230
+ORD-10281,2024-10-31,Moisturizer SPF50,Beauty,North,Lucknow,3,26.33,5,75.04,CUST-3002
+ORD-10119,2024-11-01,Smart Watch X3,Electronics,South,Hyderabad,1,104.2,10,93.78,CUST-4542
+ORD-10759,2024-11-01,Women's Kurti,Apparel,North,Chandigarh,2,21.33,0,42.66,CUST-1565
+ORD-10906,2024-11-01,Scented Candle Pack,Home & Garden,East,Guwahati,3,17.55,0,52.65,CUST-3028
+ORD-10054,2024-11-01,Smart Watch X3,Electronics,Central,Bhopal,1,118.45,0,118.45,CUST-4360
+ORD-10632,2024-11-01,Denim Jeans,Apparel,North,Jaipur,1,34.68,0,34.68,CUST-4520
+ORD-10923,2024-11-01,Kitchen Knife Set,Home & Garden,South,Kochi,2,61.51,0,123.02,CUST-1090
+ORD-10229,2024-11-01,Yoga Mat Premium,Sports,West,Surat,5,25.81,0,129.05,CUST-1552
+ORD-10595,2024-11-02,Water Bottle Insulated,Sports,Central,Raipur,1,18.88,0,18.88,CUST-1069
+ORD-10672,2024-11-02,Running Shoes X7,Sports,West,Pune,1,54.56,0,54.56,CUST-1550
+ORD-10192,2024-11-02,Water Bottle Insulated,Sports,South,Bangalore,1,18.89,0,18.89,CUST-1794
+ORD-10122,2024-11-02,Running Shoes X7,Sports,Central,Raipur,4,59.06,0,236.24,CUST-3580
+ORD-10198,2024-11-02,Lip Gloss Set,Beauty,West,Mumbai,2,15.93,0,31.86,CUST-3433
+ORD-10854,2024-11-02,Moisturizer SPF50,Beauty,Central,Raipur,1,21.54,0,21.54,CUST-4915
+ORD-10898,2024-11-02,Water Bottle Insulated,Sports,North,Jaipur,1,18.31,0,18.31,CUST-3496
+ORD-10204,2024-11-02,Women's Kurti,Apparel,West,Ahmedabad,1,21.88,15,18.6,CUST-3468
+ORD-10406,2024-11-02,USB-C Hub,Electronics,North,Jaipur,1,30.04,0,30.04,CUST-2822
+ORD-10746,2024-11-03,Bluetooth Speaker,Electronics,North,Delhi,1,45.26,0,45.26,CUST-4409
+ORD-10486,2024-11-03,USB-C Hub,Electronics,North,Lucknow,3,29.19,10,78.81,CUST-1931
+ORD-10948,2024-11-03,Wireless Earbuds Pro,Electronics,North,Lucknow,1,71.63,5,68.05,CUST-2481
+ORD-10193,2024-11-03,Lip Gloss Set,Beauty,South,Bangalore,1,13.96,0,13.96,CUST-3467
+ORD-10368,2024-11-04,Sports Socks 6-Pack,Apparel,North,Jaipur,5,10.8,10,48.6,CUST-1433
+ORD-10402,2024-11-04,Smart Watch X3,Electronics,North,Jaipur,1,118.65,0,118.65,CUST-2869
+ORD-10409,2024-11-04,Moisturizer SPF50,Beauty,North,Chandigarh,2,22.83,0,45.66,CUST-3307
+ORD-10569,2024-11-04,Sports Socks 6-Pack,Apparel,West,Ahmedabad,3,11.18,0,33.54,CUST-4018
+ORD-10454,2024-11-05,Smart Watch X3,Electronics,North,Jaipur,1,105.68,10,95.11,CUST-3153
+ORD-10786,2024-11-05,Yoga Mat Premium,Sports,West,Pune,5,26.93,0,134.65,CUST-1146
+ORD-10749,2024-11-05,Wireless Earbuds Pro,Electronics,South,Chennai,1,61.92,0,61.92,CUST-3852
+ORD-10151,2024-11-05,Cotton Bed Sheet Set,Home & Garden,Central,Indore,1,47.29,0,47.29,CUST-1506
+ORD-10105,2024-11-05,Water Bottle Insulated,Sports,North,Jaipur,2,19.36,0,38.72,CUST-3140
+ORD-10044,2024-11-06,Moisturizer SPF50,Beauty,East,Kolkata,2,22.39,15,38.06,CUST-1424
+ORD-10507,2024-11-06,Protein Powder 2kg,Sports,Central,Bhopal,2,32.07,0,64.14,CUST-1082
+ORD-10938,2024-11-07,Men's Slim Fit Shirt,Apparel,South,Kochi,1,26.33,15,22.38,CUST-4720
+ORD-10243,2024-11-07,Wireless Earbuds Pro,Electronics,West,Surat,2,71.02,0,142.04,CUST-4174
+ORD-10274,2024-11-07,Wireless Earbuds Pro,Electronics,East,Patna,5,69.62,10,313.29,CUST-3365
+ORD-10954,2024-11-07,Moisturizer SPF50,Beauty,South,Hyderabad,1,22.48,10,20.23,CUST-1052
+ORD-11019,2024-11-07,Scented Candle Pack,Home & Garden,West,Ahmedabad,3,17.9,15,45.64,CUST-2929
+ORD-10837,2024-11-07,Sports Socks 6-Pack,Apparel,Central,Bhopal,1,10.96,10,9.86,CUST-2575
+ORD-10997,2024-11-08,Protein Powder 2kg,Sports,South,Chennai,2,32.25,10,58.05,CUST-2773
+ORD-10616,2024-11-09,Sports Socks 6-Pack,Apparel,West,Pune,1,10.53,15,8.95,CUST-3700
+ORD-10814,2024-11-09,Smart Watch X3,Electronics,North,Jaipur,4,103.04,0,412.16,CUST-1352
+ORD-10056,2024-11-09,Face Serum Bundle,Beauty,South,Kochi,2,42.94,0,85.88,CUST-1113
+ORD-10826,2024-11-09,Plant Pot Ceramic,Home & Garden,North,Jaipur,1,12.48,10,11.23,CUST-4159
+ORD-10183,2024-11-10,Face Serum Bundle,Beauty,South,Kochi,1,40.33,0,40.33,CUST-4092
+ORD-10800,2024-11-10,Men's Slim Fit Shirt,Apparel,South,Hyderabad,2,23.9,5,45.41,CUST-2358
+ORD-11023,2024-11-10,Running Shoes X7,Sports,North,Chandigarh,2,57.44,0,114.88,CUST-1646
+ORD-10578,2024-11-11,Women's Kurti,Apparel,North,Lucknow,1,21.94,10,19.75,CUST-2814
+ORD-11104,2024-11-11,Women's Kurti,Apparel,East,Bhubaneswar,3,20.07,0,60.21,CUST-3069
+ORD-11016,2024-11-11,Cotton Bed Sheet Set,Home & Garden,South,Hyderabad,4,49.53,0,198.12,CUST-1968
+ORD-10808,2024-11-11,Men's Slim Fit Shirt,Apparel,North,Lucknow,4,26.67,5,101.35,CUST-1356
+ORD-10246,2024-11-12,Hair Growth Serum,Beauty,East,Kolkata,2,35.76,0,71.52,CUST-1645
+ORD-10685,2024-11-12,Face Serum Bundle,Beauty,East,Kolkata,2,43.21,0,86.42,CUST-2013
+ORD-10396,2024-11-12,Water Bottle Insulated,Sports,West,Surat,1,18.73,0,18.73,CUST-2696
+ORD-10113,2024-11-12,USB-C Hub,Electronics,South,Hyderabad,2,31.7,0,63.4,CUST-3022
+ORD-10716,2024-11-12,Women's Kurti,Apparel,West,Pune,2,20.71,5,39.35,CUST-3511
+ORD-11184,2024-11-13,Smart Watch X3,Electronics,East,Patna,3,117.27,15,299.04,CUST-4628
+ORD-10797,2024-11-13,Denim Jeans,Apparel,East,Kolkata,3,35.19,10,95.01,CUST-4777
+ORD-10513,2024-11-13,Hair Growth Serum,Beauty,Central,Indore,2,39.68,5,75.39,CUST-1771
+ORD-10807,2024-11-14,Men's Slim Fit Shirt,Apparel,West,Pune,1,23.98,0,23.98,CUST-4542
+ORD-10257,2024-11-14,Wireless Earbuds Pro,Electronics,East,Patna,2,64.5,0,129.0,CUST-4306
+ORD-10721,2024-11-15,Scented Candle Pack,Home & Garden,West,Mumbai,3,16.38,0,49.14,CUST-1288
+ORD-11186,2024-11-15,Men's Slim Fit Shirt,Apparel,South,Hyderabad,1,25.75,0,25.75,CUST-2531
+ORD-10179,2024-11-15,Yoga Mat Premium,Sports,South,Hyderabad,4,25.28,0,101.12,CUST-1586
+ORD-10972,2024-11-15,Protein Powder 2kg,Sports,Central,Raipur,4,32.59,0,130.36,CUST-3761
+ORD-11053,2024-11-15,Denim Jeans,Apparel,North,Delhi,3,35.72,10,96.44,CUST-4046
+ORD-10053,2024-11-16,Scented Candle Pack,Home & Garden,West,Pune,1,17.8,0,17.8,CUST-4572
+ORD-10365,2024-11-16,Scented Candle Pack,Home & Garden,West,Mumbai,1,17.28,5,16.42,CUST-3188
+ORD-10241,2024-11-16,Denim Jeans,Apparel,North,Chandigarh,2,39.66,0,79.32,CUST-4125
+ORD-10359,2024-11-16,Sports Socks 6-Pack,Apparel,North,Lucknow,2,11.44,0,22.88,CUST-1727
+ORD-10752,2024-11-16,Men's Slim Fit Shirt,Apparel,Central,Nagpur,4,25.84,5,98.19,CUST-1360
+ORD-10135,2024-11-17,Kitchen Knife Set,Home & Garden,Central,Nagpur,2,63.78,5,121.18,CUST-2177
+ORD-11013,2024-11-17,USB-C Hub,Electronics,South,Kochi,1,28.4,0,28.4,CUST-4212
+ORD-11091,2024-11-17,Kitchen Knife Set,Home & Garden,West,Mumbai,1,65.16,10,58.64,CUST-1503
+ORD-11025,2024-11-17,Plant Pot Ceramic,Home & Garden,East,Bhubaneswar,1,13.72,10,12.35,CUST-4274
+ORD-10536,2024-11-18,Running Shoes X7,Sports,North,Delhi,1,60.74,5,57.7,CUST-2105
+ORD-10870,2024-11-18,Kitchen Knife Set,Home & Garden,East,Guwahati,3,69.6,10,187.92,CUST-3212
+ORD-11085,2024-11-18,Lip Gloss Set,Beauty,West,Pune,3,15.73,0,47.19,CUST-1260
+ORD-10576,2024-11-19,Women's Kurti,Apparel,Central,Raipur,1,21.66,10,19.49,CUST-2178
+ORD-10790,2024-11-19,Men's Slim Fit Shirt,Apparel,Central,Raipur,2,26.33,10,47.39,CUST-3895
+ORD-10034,2024-11-19,Scented Candle Pack,Home & Garden,East,Bhubaneswar,3,18.11,0,54.33,CUST-1008
+ORD-10918,2024-11-19,Men's Slim Fit Shirt,Apparel,East,Kolkata,1,26.03,10,23.43,CUST-4684
+ORD-10446,2024-11-19,Men's Slim Fit Shirt,Apparel,North,Lucknow,1,27.93,0,27.93,CUST-2656
+ORD-10489,2024-11-20,Smart Watch X3,Electronics,East,Bhubaneswar,1,115.59,0,115.59,CUST-1684
+ORD-10999,2024-11-20,Women's Kurti,Apparel,North,Delhi,2,20.77,0,41.54,CUST-3044
+ORD-10509,2024-11-20,Sports Socks 6-Pack,Apparel,West,Ahmedabad,2,11.47,0,22.94,CUST-4667
+ORD-11080,2024-11-20,Plant Pot Ceramic,Home & Garden,North,Chandigarh,2,13.71,15,23.31,CUST-4495
+ORD-10412,2024-11-20,USB-C Hub,Electronics,East,Guwahati,1,29.27,10,26.34,CUST-2014
+ORD-10413,2024-11-20,Face Serum Bundle,Beauty,East,Bhubaneswar,2,41.35,5,78.56,CUST-4190
+ORD-10002,2024-11-20,Women's Kurti,Apparel,North,Jaipur,1,19.37,0,19.37,CUST-3465
+ORD-10541,2024-11-21,USB-C Hub,Electronics,West,Surat,1,27.66,0,27.66,CUST-3963
+ORD-10242,2024-11-21,Bluetooth Speaker,Electronics,East,Patna,1,45.47,0,45.47,CUST-1464
+ORD-11122,2024-11-22,Plant Pot Ceramic,Home & Garden,West,Mumbai,3,13.76,5,39.22,CUST-4261
+ORD-10325,2024-11-22,Water Bottle Insulated,Sports,West,Pune,1,17.73,0,17.73,CUST-2159
+ORD-10844,2024-11-24,Moisturizer SPF50,Beauty,South,Chennai,2,22.55,0,45.1,CUST-4215
+ORD-11181,2024-11-25,Yoga Mat Premium,Sports,Central,Raipur,3,24.1,0,72.3,CUST-4785
+ORD-10465,2024-11-25,USB-C Hub,Electronics,West,Ahmedabad,5,29.0,15,123.25,CUST-2620
+ORD-10314,2024-11-25,Smart Watch X3,Electronics,South,Bangalore,2,115.54,10,207.97,CUST-1573
+ORD-10367,2024-11-25,Women's Kurti,Apparel,East,Kolkata,1,19.88,5,18.89,CUST-1681
+ORD-10141,2024-11-25,Moisturizer SPF50,Beauty,West,Pune,1,23.78,20,19.02,CUST-2225
+ORD-10718,2024-11-26,Running Shoes X7,Sports,North,Delhi,1,59.07,0,59.07,CUST-3338
+ORD-10470,2024-11-26,Sports Socks 6-Pack,Apparel,South,Bangalore,2,10.39,0,20.78,CUST-2356
+ORD-10249,2024-11-26,Bluetooth Speaker,Electronics,North,Jaipur,5,45.96,0,229.8,CUST-4150
+ORD-10035,2024-11-27,Cotton Bed Sheet Set,Home & Garden,South,Kochi,1,49.62,5,47.14,CUST-4208
+ORD-10248,2024-11-27,Kitchen Knife Set,Home & Garden,North,Lucknow,1,71.76,0,71.76,CUST-4621
+ORD-11198,2024-11-28,Cotton Bed Sheet Set,Home & Garden,West,Mumbai,1,48.2,10,43.38,CUST-1611
+ORD-11102,2024-11-28,Hair Growth Serum,Beauty,South,Bangalore,2,37.24,0,74.48,CUST-3095
+ORD-10523,2024-11-29,Scented Candle Pack,Home & Garden,North,Chandigarh,1,16.2,0,16.2,CUST-3332
+ORD-11024,2024-11-29,Water Bottle Insulated,Sports,East,Bhubaneswar,3,19.05,10,51.44,CUST-2308
+ORD-10012,2024-11-29,Hair Growth Serum,Beauty,South,Chennai,1,39.62,10,35.66,CUST-2288
+ORD-10679,2024-11-29,Running Shoes X7,Sports,Central,Indore,1,60.27,0,60.27,CUST-4715
+ORD-10479,2024-11-29,Protein Powder 2kg,Sports,Central,Raipur,2,34.48,5,65.51,CUST-2086
+ORD-10051,2024-11-29,Lip Gloss Set,Beauty,West,Surat,5,15.39,15,65.41,CUST-1969
+ORD-10472,2024-11-29,Hair Growth Serum,Beauty,South,Hyderabad,1,38.15,0,38.15,CUST-4223
+ORD-10140,2024-11-30,Water Bottle Insulated,Sports,South,Hyderabad,1,18.99,10,17.09,CUST-2905
+ORD-10499,2024-12-01,Running Shoes X7,Sports,South,Kochi,3,54.39,5,155.01,CUST-3477
+ORD-10227,2024-12-01,Face Serum Bundle,Beauty,West,Ahmedabad,3,37.54,5,106.99,CUST-3573
+ORD-11197,2024-12-01,Face Serum Bundle,Beauty,North,Lucknow,1,37.55,20,30.04,CUST-4874
+ORD-10306,2024-12-02,Smart Watch X3,Electronics,South,Chennai,2,97.61,10,175.7,CUST-4824
+ORD-10582,2024-12-05,Face Serum Bundle,Beauty,North,Jaipur,2,36.37,0,72.74,CUST-2321
+ORD-11172,2024-12-05,Protein Powder 2kg,Sports,West,Ahmedabad,1,31.37,5,29.8,CUST-2914
+ORD-10676,2024-12-06,Face Serum Bundle,Beauty,South,Kochi,1,40.76,15,34.65,CUST-1814
+ORD-11062,2024-12-07,Moisturizer SPF50,Beauty,East,Kolkata,4,21.04,0,84.16,CUST-2691
+ORD-10933,2024-12-08,Hair Growth Serum,Beauty,East,Patna,1,33.82,15,28.75,CUST-3349
+ORD-10811,2024-12-08,Plant Pot Ceramic,Home & Garden,West,Ahmedabad,1,12.14,0,12.14,CUST-3551
+ORD-10442,2024-12-09,Water Bottle Insulated,Sports,North,Chandigarh,1,18.25,0,18.25,CUST-1432
+ORD-10155,2024-12-09,Moisturizer SPF50,Beauty,Central,Nagpur,1,22.29,0,22.29,CUST-2858
+ORD-10447,2024-12-09,Plant Pot Ceramic,Home & Garden,East,Bhubaneswar,1,11.79,10,10.61,CUST-1497
+ORD-10500,2024-12-09,Bluetooth Speaker,Electronics,North,Chandigarh,4,41.37,0,165.48,CUST-3115
+ORD-10662,2024-12-09,Water Bottle Insulated,Sports,West,Ahmedabad,1,16.39,15,13.93,CUST-3768
+ORD-11075,2024-12-10,Scented Candle Pack,Home & Garden,Central,Raipur,2,16.34,5,31.05,CUST-2191
+ORD-10070,2024-12-10,Women's Kurti,Apparel,North,Delhi,1,20.54,5,19.51,CUST-3289
+ORD-11012,2024-12-10,Face Serum Bundle,Beauty,South,Hyderabad,3,35.76,0,107.28,CUST-3865
+ORD-10519,2024-12-10,Women's Kurti,Apparel,West,Pune,4,20.85,5,79.23,CUST-1910
+ORD-10706,2024-12-12,Protein Powder 2kg,Sports,Central,Bhopal,2,30.61,0,61.22,CUST-2130
+ORD-10262,2024-12-12,Sports Socks 6-Pack,Apparel,South,Bangalore,3,11.22,5,31.98,CUST-1777
+ORD-10391,2024-12-13,USB-C Hub,Electronics,West,Pune,1,29.06,5,27.61,CUST-4526
+ORD-11089,2024-12-13,USB-C Hub,Electronics,West,Mumbai,3,25.94,0,77.82,CUST-3580
+ORD-10476,2024-12-15,Wireless Earbuds Pro,Electronics,South,Chennai,1,59.67,0,59.67,CUST-3998
+ORD-11105,2024-12-17,USB-C Hub,Electronics,West,Ahmedabad,1,28.03,0,28.03,CUST-4098
+ORD-10533,2024-12-20,Men's Slim Fit Shirt,Apparel,North,Lucknow,2,25.64,0,51.28,CUST-3622
+ORD-10848,2024-12-20,Yoga Mat Premium,Sports,Central,Bhopal,2,23.98,0,47.96,CUST-4205
+ORD-11055,2024-12-22,Cotton Bed Sheet Set,Home & Garden,North,Chandigarh,1,47.53,0,47.53,CUST-4082
+ORD-10532,2024-12-27,Cotton Bed Sheet Set,Home & Garden,North,Chandigarh,2,42.81,5,81.34,CUST-3415
